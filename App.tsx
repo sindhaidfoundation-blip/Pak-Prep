@@ -1,10 +1,11 @@
 import React, {useEffect,useMemo,useState} from 'react';
 import {SafeAreaView,StatusBar,ScrollView,View,Text,Pressable,TextInput,StyleSheet,Linking,Alert} from 'react-native';
-import {regions,recruiters,jobFamilies,subjects} from './src/data/catalog';
+import {regions,recruiters,jobFamilies,subjects,examTracks} from './src/data/catalog';
 import {practiceQuestions} from './src/data/practiceQuestions';
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
 type Tab='Home'|'Jobs'|'Papers'|'MCQs'|'Quiz'|'Dawn'|'Saved';
+type Language='en'|'ur';
 const G='#075B32',D='#17231C',P='#EAF4EE';
 const dawn=[
  {title:'Governance failures',date:'10 Aug 2026',url:'https://www.dawn.com/news/2021796',summary:'An opinion article discussing governance challenges and institutional reform.',words:[['Spurious','جعلی / بے بنیاد','false, unfounded','genuine, authentic','A spurious argument cannot support sound public policy.'],['Traction','پذیرائی / پیش رفت','momentum, progress','stagnation','The reform proposal failed to gain traction.'],['Cumulative','مجموعی','combined, accumulated','individual, separate','The cumulative impact of weak institutions can undermine development.']]},
@@ -15,8 +16,10 @@ function Btn({label,onPress,soft=false}:{label:string;onPress:()=>void;soft?:boo
 function Card({children}:{children:React.ReactNode}){return <View style={s.card}>{children}</View>}
 function Header({title,sub}:{title:string;sub:string}){return <View style={s.header}><Text style={s.brand}>PAK-PREP</Text><Text style={s.h1}>{title}</Text><Text style={s.sub}>{sub}</Text></View>}
 export default function App(){
+ const [language,setLanguage]=useState<Language>('en');
  const [tab,setTab]=useState<Tab>('Home'),[region,setRegion]=useState<string>('All Pakistan'),[query,setQuery]=useState(''),[progress,setProgress]=useState<Progress>({bookmarks:[],completedQuizIds:[]}),[selectedPost,setSelectedPost]=useState<{family:string;post:string;bps:string}|null>(null),[selectedMcqSubject,setSelectedMcqSubject]=useState<string|null>(null),[englishCategory,setEnglishCategory]=useState<string|null>(null),[answers,setAnswers]=useState<Record<string,number>>({}),[quizFinished,setQuizFinished]=useState(false),[expanded,setExpanded]=useState(0),[mcqPage,setMcqPage]=useState(0),[gotoPage,setGotoPage]=useState('1');
- useEffect(()=>{getProgress().then(setProgress)},[]);
+ useEffect(()=>{getProgress().then(value=>{setProgress(value);if(value.language==='ur'||value.language==='en')setLanguage(value.language)})},[]);
+ const changeLanguage=async(next:Language)=>{setLanguage(next);const updated={...progress,language:next};setProgress(updated);await saveProgress(updated)};
  const persist=async(next:Progress)=>{setProgress(next);await saveProgress(next)};
  const toggle=async(id:string)=>{const bookmarks=progress.bookmarks.includes(id)?progress.bookmarks.filter(x=>x!==id):[...progress.bookmarks,id];await persist({...progress,bookmarks});};
  const activeQuestions=useMemo(()=>practiceQuestions.filter(q=>(!selectedMcqSubject||q.subject===selectedMcqSubject||(selectedMcqSubject==='Pakistan Affairs'&&q.subject==='Pakistan Studies')||(selectedMcqSubject==='Pakistan Studies'&&q.subject==='Pakistan Affairs')||(selectedMcqSubject==='Computer'&&q.subject==='Computer Science')||(selectedMcqSubject==='G.K'&&q.subject==='General Knowledge')||(selectedMcqSubject==='Islamiat'&&q.subject==='Islamic Studies'))&&(!englishCategory||q.category===englishCategory)),[selectedMcqSubject,englishCategory]);
@@ -50,7 +53,7 @@ export default function App(){
   const setSubject=(subject:string|null)=>{setEnglishCategory(null);setSelectedMcqSubject(subject);setAnswers({});setQuizFinished(false);setMcqPage(0);setGotoPage('1')};
   const subjectMatches=(subject:string)=>practiceQuestions.filter(q=>q.subject===subject||(subject==='Pakistan Affairs'&&q.subject==='Pakistan Studies')||(subject==='Pakistan Studies'&&q.subject==='Pakistan Affairs')||(subject==='Computer'&&q.subject==='Computer Science')||(subject==='General Knowledge'&&q.subject==='G.K')||(subject==='Islamic Studies'&&q.subject==='Islamiat'));
   return <><View style={s.mcqHeader}>
-   <View style={s.logoRow}><View style={s.logoPeople}><View style={s.personSmall}><View style={s.personHead}/><View style={s.personBody}/></View><View style={s.personTall}><View style={s.personHead}/><View style={s.personBody}/></View><View style={s.personSmall}><View style={s.personHead}/><View style={s.personBody}/></View></View><View><Text style={s.logoThe}>the</Text><Text style={s.logoMain}>tuition</Text><Text style={s.logoCentre}>centre</Text></View></View>
+   <View style={s.logoRow}><View style={s.logoPeople}><View style={s.personSmall}><View style={s.personHead}/><View style={s.personBody}/></View><View style={s.personTall}><View style={s.personHead}/><View style={s.personBody}/></View><View style={s.personSmall}><View style={s.personHead}/><View style={s.personBody}/></View></View><View><Text style={s.mcqBrand}>PAK-PREP</Text></View></View>
    <Text style={s.mcqTagline}>LEARN  ·  PRACTICE  ·  EXCEL</Text>
   </View><View style={s.mcqPage}>
    {!selectedMcqSubject?<><Text style={s.mcqPageTitle}>MCQs Preparation</Text><View style={s.mcqSectionHead}><View style={{flex:1}}><Text style={s.mcqSectionTitle}>Subjects</Text><Text style={s.muted}>Choose a subject to explore MCQs</Text></View><Pressable onPress={()=>setSubject(null)}><Text style={s.mcqViewAll}>View All ›</Text></Pressable></View>
