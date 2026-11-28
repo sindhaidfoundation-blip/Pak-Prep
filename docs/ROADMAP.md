@@ -15,6 +15,8 @@
 3. Collect authorized papers from federal, provincial, AJK and GB bodies.
 4. Add searchable paper detail, PDF viewer, answer keys and explanations.
 5. Add timed quizzes, bookmarks, history and progress screens.
+6. Expand CSS, PMS and Sindh CCE subject-wise practice banks and syllabus mapping.
+7. Complete English/Urdu localization across every screen and verify right-to-left rendering.
 6. Complete Dawn article catalogue and independently verified vocabulary.
 7. Add offline downloads, accessibility, localization and device QA.
 8. Complete signed Android APK/AAB and iOS IPA builds and store submissions.
