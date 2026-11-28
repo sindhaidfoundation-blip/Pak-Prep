@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 const KEY = 'pak-prep-progress-v1';
-export type Progress = {bookmarks:string[];completedQuizIds:string[];lastOpenedAt?:string};
+export type Progress = {bookmarks:string[];completedQuizIds:string[];lastOpenedAt?:string;language?:'en'|'ur'};
 const empty:Progress = {bookmarks:[],completedQuizIds:[]};
 
 export async function getProgress():Promise<Progress>{
@@ -13,7 +13,8 @@ export async function getProgress():Promise<Progress>{
   return {
    bookmarks:Array.isArray(value.bookmarks)?value.bookmarks.filter((x):x is string=>typeof x==='string'):[],
    completedQuizIds:Array.isArray(value.completedQuizIds)?value.completedQuizIds.filter((x):x is string=>typeof x==='string'):[],
-   ...(typeof value.lastOpenedAt==='string'?{lastOpenedAt:value.lastOpenedAt}:{})
+   ...(typeof value.lastOpenedAt==='string'?{lastOpenedAt:value.lastOpenedAt}:{}),
+   ...(value.language==='en'||value.language==='ur'?{language:value.language}:{})
   };
  } catch { return empty; }
 }
