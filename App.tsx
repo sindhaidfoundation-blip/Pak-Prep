@@ -51,7 +51,7 @@ export default function App(){
   const shown=activeQuestions[mcqPage];
   const picked=shown?answers[shown.id]:undefined;
   const setSubject=(subject:string|null)=>{setEnglishCategory(null);setSelectedMcqSubject(subject);setAnswers({});setQuizFinished(false);setMcqPage(0);setGotoPage('1')};
-  const subjectMatches=(subject:string)=>practiceQuestions.filter(q=>q.subject===subject||(subject==='Pakistan Affairs'&&q.subject==='Pakistan Studies')||(subject==='Pakistan Studies'&&q.subject==='Pakistan Affairs')||(subject==='Computer'&&q.subject==='Computer Science')||(subject==='General Knowledge'&&q.subject==='G.K')||(subject==='Islamic Studies'&&q.subject==='Islamiat'));
+  const subjectMatches=(subject:string)=>practiceQuestions.filter(q=>q.subject===subject||(subject==='Pakistan Affairs'&&q.subject==='Pakistan Studies')||(subject==='Pakistan Studies'&&q.subject==='Pakistan Affairs')||(subject==='Computer'&&q.subject==='Computer Science')||(subject==='Computer Science'&&q.subject==='Computer')||(subject==='General Knowledge'&&q.subject==='G.K')||(subject==='Islamic Studies'&&q.subject==='Islamiat'));
   return <><View style={s.mcqHeader}>
    <View style={s.logoRow}><View style={s.logoPeople}><View style={s.personSmall}><View style={s.personHead}/><View style={s.personBody}/></View><View style={s.personTall}><View style={s.personHead}/><View style={s.personBody}/></View><View style={s.personSmall}><View style={s.personHead}/><View style={s.personBody}/></View></View><View><Text style={s.logoThe}>the</Text><Text style={s.logoMain}>tuition</Text><Text style={s.logoCentre}>centre</Text></View></View>
    <Text style={s.mcqTagline}>LEARN  ·  PRACTICE  ·  EXCEL</Text>
