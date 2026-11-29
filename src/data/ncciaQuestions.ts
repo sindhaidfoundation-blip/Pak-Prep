@@ -3661,7 +3661,7 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "moral",
       "morale",
       "morral",
-      "morale"
+      "morals"
     ],
     "answerIndex": 0
   },
