@@ -509,11 +509,11 @@ export const ncciaQuestions: NcciaQuestion[] = [
     "answerIndex": 3
   },
   {
-    "id": "nccia-047",
-    "question": "What does \"cardinality\" mean in a database relationship?",
+    "id": "nccia-47",
+    "question": "In an ER model, what does cardinality specify?",
     "options": [
       "The number of attributes",
-      "The number of relationships between entities",
+      "The number of entity instances that can participate in a relationship",
       "The number of tables",
       "The number of records"
     ],
@@ -542,11 +542,11 @@ export const ncciaQuestions: NcciaQuestion[] = [
     "answerIndex": 0
   },
   {
-    "id": "nccia-050",
-    "question": "Which key is used to uniquely identify a record but can have NULL values?",
+    "id": "nccia-50",
+    "question": "Which constraint prevents duplicate values in a column, with NULL handling depending on the DBMS?",
     "options": [
       "Primary Key",
-      "Unique Key",
+      "Unique constraint",
       "Foreign Key",
       "Composite Key"
     ],
@@ -597,8 +597,8 @@ export const ncciaQuestions: NcciaQuestion[] = [
     "answerIndex": 0
   },
   {
-    "id": "nccia-055",
-    "question": "Which of the following is a type of database relationship constraint?",
+    "id": "nccia-55",
+    "question": "Which of the following is a type of database key?",
     "options": [
       "Primary Key",
       "Foreign Key",
@@ -630,10 +630,10 @@ export const ncciaQuestions: NcciaQuestion[] = [
     "answerIndex": 3
   },
   {
-    "id": "nccia-058",
+    "id": "nccia-58",
     "question": "What is switching in telecommunications?",
     "options": [
-      "Routing data between devices",
+      "Selecting a path to connect communicating devices",
       "Encrypting data",
       "Compressing data",
       "Storing data"
@@ -1026,13 +1026,13 @@ export const ncciaQuestions: NcciaQuestion[] = [
     "answerIndex": 1
   },
   {
-    "id": "nccia-094",
-    "question": "Choose the pair of words with a similar relationship: \"Doctor : Hospital\"",
+    "id": "nccia-94",
+    "question": "Which pair shows a profession followed by its typical workplace?",
     "options": [
       "Teacher : School",
-      "Farmer : Field",
+      "Farmer : Crop",
       "Pilot : Airplane",
-      "Chef : Kitchen"
+      "Chef : Recipe"
     ],
     "answerIndex": 0
   },
@@ -3403,12 +3403,12 @@ export const ncciaQuestions: NcciaQuestion[] = [
   },
   {
     "id": "nccia-362",
-    "question": "Choose the pair with a similar relationship to “Pen : Write”.",
+    "question": "Which pair shows an object followed by its primary action, like “Pen : Write”?",
     "options": [
       "Knife : Cut",
-      "Book : Read",
-      "Chair : Sit",
-      "Table : Eat"
+      "Book : Paper",
+      "Chair : Wood",
+      "Table : Room"
     ],
     "answerIndex": 0
   },
@@ -4739,20 +4739,20 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "moral",
       "morale",
       "morral",
-      "morral"
+      "morale"
     ],
     "answerIndex": 0
   },
   {
     "id": "nccia-484",
-    "question": "Choose the correct word: “He has a strong ___.”",
+    "question": "Choose the correct word: “The team’s ___ remained high after the victory.”",
     "options": [
       "moral",
       "morale",
-      "morral",
-      "morral"
+      "moralize",
+      "morals"
     ],
-    "answerIndex": 0
+    "answerIndex": 1
   },
   {
     "id": "nccia-485",
