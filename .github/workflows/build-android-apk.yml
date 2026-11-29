@@ -5,6 +5,10 @@ on:
   push:
     branches:
       - fix/tuition-centre-mcq-audit
+      - fix/complete-existing-app-audit
+  pull_request:
+    branches:
+      - main
 
 jobs:
   build-release-apk:
@@ -56,6 +60,12 @@ jobs:
 
       - name: Install JavaScript dependencies
         run: npm install --no-audit --no-fund
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Validate past-paper and MCQ data
+        run: npm run validate
 
       - name: Generate Android native project
         run: npx expo prebuild --platform android --no-install --non-interactive
