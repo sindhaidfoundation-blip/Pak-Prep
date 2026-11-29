@@ -1104,7 +1104,7 @@ export const ncciaQuestions: NcciaQuestion[] = [
   },
   {
     "id": "nccia-101",
-    "question": "OSI model mein kitni layers hoti hain?",
+    "question": "How many layers are there in the OSI model?",
     "options": [
       "5",
       "6",
