@@ -13,7 +13,7 @@ const dawn=[
 function open(url:string){Linking.openURL(url).catch(()=>Alert.alert('Unable to open link','Please try again later.'))}
 function Btn({label,onPress,soft=false}:{label:string;onPress:()=>void;soft?:boolean}){return <Pressable onPress={onPress} style={[s.btn,soft&&s.soft]}><Text style={[s.btnText,soft&&{color:G}]}>{label}</Text></Pressable>}
 function Card({children}:{children:React.ReactNode}){return <View style={s.card}>{children}</View>}
-function Header({title,sub}:{title:string;sub:string}){return <View style={s.header}><Text style={s.brand}>PAK-PREP</Text><Text style={s.h1}>{title}</Text><Text style={s.sub}>{sub}</Text></View>}
+function Header({title,sub}:{title:string;sub:string}){return <View style={s.header}><Text style={s.brand}>THE TUITION CENTRE</Text><Text style={s.h1}>{title}</Text><Text style={s.sub}>{sub}</Text></View>}
 export default function App(){
  const [tab,setTab]=useState<Tab>('Home'),[region,setRegion]=useState<string>('All Pakistan'),[query,setQuery]=useState(''),[progress,setProgress]=useState<Progress>({bookmarks:[],completedQuizIds:[]}),[selectedPost,setSelectedPost]=useState<{family:string;post:string;bps:string}|null>(null),[selectedMcqSubject,setSelectedMcqSubject]=useState<string|null>(null),[englishCategory,setEnglishCategory]=useState<string|null>(null),[answers,setAnswers]=useState<Record<string,number>>({}),[quizFinished,setQuizFinished]=useState(false),[expanded,setExpanded]=useState(0),[mcqPage,setMcqPage]=useState(0),[gotoPage,setGotoPage]=useState('1');
  useEffect(()=>{getProgress().then(setProgress)},[]);
@@ -31,24 +31,28 @@ export default function App(){
  const Jobs=()=> <><Header title="Job-wise Past Papers" sub="Find a post by region, recruiting body and BPS-5 to BPS-22"/><View style={s.content}><Btn label="Commission-wise past papers" onPress={()=>setTab('Papers')}/><ScrollView horizontal showsHorizontalScrollIndicator={false}>{['All Pakistan',...regions].map(r=><Pressable key={r} onPress={()=>setRegion(r)} style={[s.chip,region===r&&s.chipOn]}><Text style={[s.chipText,region===r&&{color:'#fff'}]}>{r}</Text></Pressable>)}</ScrollView><TextInput value={query} onChangeText={setQuery} placeholder="Search commission, department or post" style={s.search}/><Text style={s.section}>Recruiting bodies</Text>{filteredRecruiters.map(r=><Card key={r.name}><Text style={s.rowTitle}>{r.name}</Text><Text style={s.muted}>{r.type} · {r.region}</Text><Btn label="Open official website ↗" soft onPress={()=>open(r.url)}/></Card>)}<Text style={s.section}>Job categories</Text>{filteredJobs.map(f=><Card key={f.id}><Text style={s.rowTitle}>{f.name}</Text><Text style={s.muted}>Typical scales: BPS {f.bps}</Text>{f.posts.map(post=><View key={post} style={s.postRow}><Pressable style={{flex:1}} onPress={()=>setSelectedPost({family:f.name,post,bps:f.bps})}><Text style={s.postText}>{post}</Text></Pressable><Pressable onPress={()=>toggle('post:'+post)}><Text style={{color:G,fontWeight:'900'}}>{progress.bookmarks.includes('post:'+post)?'★':'☆'}</Text></Pressable><Text style={s.arrow}>›</Text></View>)}</Card>)}{selectedPost&&<View style={s.overlay}><View style={s.modal}><Text style={s.section}>{selectedPost.post}</Text><Text style={s.muted}>{selectedPost.family} · typical BPS range {selectedPost.bps}</Text><Text style={s.bodyText}>No verified paper has been imported for this exact post yet. This page will contain only this post’s past papers, answer keys and source details.</Text><Btn label="Close" onPress={()=>setSelectedPost(null)}/></View></View>}</View></>;
  const mcqFolders=[
   {label:'English',subject:'English',icon:'📘',color:'#E9F2FF'},
-  {label:'G.K',subject:'General Knowledge',icon:'🌍',color:'#E7F8EC'},
-  {label:'Pakistan Affairs',subject:'Pakistan Affairs',icon:'🇵🇰',color:'#FFF2DC'},
-  {label:'Islamiat',subject:'Islamic Studies',icon:'☪️',color:'#F0E9FF'},
+  {label:'General Knowledge',subject:'General Knowledge',icon:'🌍',color:'#E7F8EC'},
+  {label:'Pakistan Studies & Affairs',subject:'Pakistan Studies',icon:'🇵🇰',color:'#FFF2DC'},
+  {label:'Islamic Studies',subject:'Islamic Studies',icon:'☪️',color:'#F0E9FF'},
   {label:'Everyday Science',subject:'Everyday Science',icon:'🔬',color:'#E3F7FA'},
-  {label:'Computer',subject:'Computer Science',icon:'💻',color:'#FCEAF0'},
-  {label:'Pedagogy',subject:'Pedagogy',icon:'📚',color:'#E9F2FF'},
-  {label:'Political Science',subject:'Political Science',icon:'🏛️',color:'#E7F8EC'},
-  {label:'World Affairs',subject:'World Affairs',icon:'🌐',color:'#FFF2DC'},
+  {label:'Mathematics',subject:'Mathematics',icon:'➗',color:'#FCEAF0'},
+  {label:'Computer Science',subject:'Computer Science',icon:'💻',color:'#E9F2FF'},
   {label:'Current Affairs',subject:'Current Affairs',icon:'📰',color:'#F0E9FF'},
-  {label:'Accounting',subject:'Accounting',icon:'🧾',color:'#E3F7FA'},
-  {label:'Sociology',subject:'Sociology',icon:'👥',color:'#FCEAF0'}
+  {label:'Urdu',subject:'Urdu',icon:'ا',color:'#FFF2DC'},
+  {label:'Sindhi',subject:'Sindhi',icon:'سن',color:'#E7F8EC'},
+  {label:'Pedagogy',subject:'Pedagogy',icon:'📚',color:'#E9F2FF'},
+  {label:'Analytical Reasoning',subject:'Analytical Reasoning',icon:'🧠',color:'#FCEAF0'},
+  {label:'Geography',subject:'Geography',icon:'🗺️',color:'#E3F7FA'},
+  {label:'NCCIA',subject:'NCCIA',icon:'🛡️',color:'#E7F8EC'},
+  {label:'World Affairs',subject:'World Affairs',icon:'🌐',color:'#FFF2DC'},
+  {label:'Accounting',subject:'Accounting',icon:'🧾',color:'#E3F7FA'}
  ];
  const indexOfQuestion=(id:string)=>activeQuestions.findIndex(q=>q.id===id);
  const MCQs=()=>{
   const shown=activeQuestions[mcqPage];
   const picked=shown?answers[shown.id]:undefined;
   const setSubject=(subject:string|null)=>{setEnglishCategory(null);setSelectedMcqSubject(subject);setAnswers({});setQuizFinished(false);setMcqPage(0);setGotoPage('1')};
-  const subjectMatches=(subject:string)=>practiceQuestions.filter(q=>q.subject===subject||(subject==='Pakistan Affairs'&&q.subject==='Pakistan Studies')||(subject==='Pakistan Studies'&&q.subject==='Pakistan Affairs')||(subject==='Computer'&&q.subject==='Computer Science')||(subject==='General Knowledge'&&q.subject==='G.K')||(subject==='Islamic Studies'&&q.subject==='Islamiat'));
+  const subjectMatches=(subject:string)=>practiceQuestions.filter(q=>subject==='Pakistan Studies'?(q.subject==='Pakistan Studies'||q.subject==='Pakistan Affairs'):subject==='Islamic Studies'?(q.subject==='Islamic Studies'||q.subject==='Islamiat'):subject==='Computer Science'?(q.subject==='Computer Science'||q.subject==='Computer'):q.subject===subject);
   return <><View style={s.mcqHeader}>
    <View style={s.logoRow}><View style={s.logoPeople}><View style={s.personSmall}><View style={s.personHead}/><View style={s.personBody}/></View><View style={s.personTall}><View style={s.personHead}/><View style={s.personBody}/></View><View style={s.personSmall}><View style={s.personHead}/><View style={s.personBody}/></View></View><View><Text style={s.logoThe}>the</Text><Text style={s.logoMain}>tuition</Text><Text style={s.logoCentre}>centre</Text></View></View>
    <Text style={s.mcqTagline}>LEARN  ·  PRACTICE  ·  EXCEL</Text>
