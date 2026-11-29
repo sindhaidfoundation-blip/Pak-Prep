@@ -536,7 +536,7 @@ export const ncciaQuestions: NcciaQuestion[] = [
     "options": [
       "To design the database structure",
       "To encrypt data",
-      "To backup data",
+      "To back up data",
       "To sort data"
     ],
     "answerIndex": 0
@@ -592,7 +592,7 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "To uniquely identify each record",
       "To encrypt data",
       "To sort data",
-      "To backup data"
+      "To back up data"
     ],
     "answerIndex": 0
   },
