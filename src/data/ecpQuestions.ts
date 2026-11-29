@@ -1,6 +1,6 @@
 export type EcpQuestion = { id: string; question: string; options: string[]; answerIndex: number };
 
-// User-supplied ECP preparation set (100 questions). These are practice MCQs, not represented as official past-paper questions.
+// User-supplied ECP preparation sets. These are practice MCQs, not represented as official past-paper questions.
 export const ecpQuestions: EcpQuestion[] = [
   {
     "id": "ecp-1",
@@ -1099,6 +1099,1106 @@ export const ecpQuestions: EcpQuestion[] = [
       "Lion",
       "Markhor",
       "Crescent"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-101",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Definitely",
+      "Definitly",
+      "Defenitely",
+      "Definetely"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-102",
+    "question": "Synonym of \"Benevolent\"",
+    "options": [
+      "Cruel",
+      "Kind",
+      "Selfish",
+      "Strict"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-103",
+    "question": "Antonym of \"Urban\"",
+    "options": [
+      "City",
+      "Rural",
+      "Modern",
+      "Town"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-104",
+    "question": "She has confidence _____ her ability.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "for"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-105",
+    "question": "The plural of \"Phenomenon\" is:",
+    "options": [
+      "Phenomenons",
+      "Phenomena",
+      "Phenomenae",
+      "Phenomenas"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-106",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "He don't know the answer.",
+      "He doesn't knows the answer.",
+      "He doesn't know the answer.",
+      "He not know the answer."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-107",
+    "question": "A person who talks too much is:",
+    "options": [
+      "Silent",
+      "Garrulous",
+      "Reserved",
+      "Quiet"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-108",
+    "question": "Passive voice of \"She is writing a letter\":",
+    "options": [
+      "A letter is written by her.",
+      "A letter is being written by her.",
+      "A letter was written by her.",
+      "A letter has been written by her."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-109",
+    "question": "They have been waiting here _____ morning.",
+    "options": [
+      "for",
+      "since",
+      "from",
+      "at"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-110",
+    "question": "Synonym of \"Vital\"",
+    "options": [
+      "Unimportant",
+      "Essential",
+      "Minor",
+      "Optional"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-111",
+    "question": "Antonym of \"Generous\"",
+    "options": [
+      "Kind",
+      "Miserly",
+      "Liberal",
+      "Helpful"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-112",
+    "question": "I prefer tea _____ coffee.",
+    "options": [
+      "than",
+      "to",
+      "over",
+      "from"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-113",
+    "question": "\"To bite the bullet\" means:",
+    "options": [
+      "To eat quickly",
+      "To face a difficult situation bravely",
+      "To be angry",
+      "To waste time"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-114",
+    "question": "If I _____ known, I would have come.",
+    "options": [
+      "have",
+      "had",
+      "has",
+      "will have"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-115",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Occasion",
+      "Ocassion",
+      "Occassion",
+      "Ocasion"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-116",
+    "question": "25% of 200 is:",
+    "options": [
+      "25",
+      "40",
+      "50",
+      "75"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-117",
+    "question": "The average of 8, 13, 25, 43, and 11 is:",
+    "options": [
+      "18",
+      "20",
+      "22",
+      "25"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-118",
+    "question": "A car travels 120 km in 2 hours. Its speed is:",
+    "options": [
+      "50 km/h",
+      "60 km/h",
+      "70 km/h",
+      "80 km/h"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-119",
+    "question": "Solve: 12 ÷ 3 + 2 × 5 = ?",
+    "options": [
+      "14",
+      "16",
+      "20",
+      "22"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-120",
+    "question": "The ratio of 3 to 12 is:",
+    "options": [
+      "1:2",
+      "1:3",
+      "1:4",
+      "1:5"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-121",
+    "question": "What is 15% of 400?",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "70"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-122",
+    "question": "An item is bought for Rs. 800 and sold for Rs. 1000. The profit percentage is:",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "35%"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-123",
+    "question": "If 2x + 5 = 25, then x = ?",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-124",
+    "question": "The area of a rectangle with length 10 cm and width 5 cm is:",
+    "options": [
+      "15 cm²",
+      "30 cm²",
+      "50 cm²",
+      "100 cm²"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-125",
+    "question": "2/5 of 100 is:",
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-126",
+    "question": "The LCM of 6 and 8 is:",
+    "options": [
+      "12",
+      "24",
+      "36",
+      "48"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-127",
+    "question": "The HCF of 15 and 25 is:",
+    "options": [
+      "3",
+      "5",
+      "10",
+      "15"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-128",
+    "question": "Convert 0.75 into a fraction:",
+    "options": [
+      "1/2",
+      "2/3",
+      "3/4",
+      "4/5"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-129",
+    "question": "The perimeter of a square with side 7 cm is:",
+    "options": [
+      "14 cm",
+      "21 cm",
+      "28 cm",
+      "49 cm"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-130",
+    "question": "If 5 pens cost Rs. 100, what is the cost of 8 pens?",
+    "options": [
+      "Rs. 120",
+      "Rs. 140",
+      "Rs. 160",
+      "Rs. 180"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-131",
+    "question": "The largest ocean in the world is:",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Arctic",
+      "Pacific"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "ecp-132",
+    "question": "Who is the current President of Pakistan?",
+    "options": [
+      "Asif Ali Zardari",
+      "Arif Alvi",
+      "Mamnoon Hussain",
+      "Pervez Musharraf"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-133",
+    "question": "The smallest continent by area is:",
+    "options": [
+      "Europe",
+      "Australia",
+      "Antarctica",
+      "South America"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-134",
+    "question": "Which gas is commonly used in balloons?",
+    "options": [
+      "Oxygen",
+      "Helium",
+      "Nitrogen",
+      "Carbon Dioxide"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-135",
+    "question": "The currency of Canada is:",
+    "options": [
+      "Dollar",
+      "Pound",
+      "Euro",
+      "Yen"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-136",
+    "question": "The first President of Pakistan was:",
+    "options": [
+      "Quaid-e-Azam",
+      "Iskander Mirza",
+      "Ayub Khan",
+      "Yahya Khan"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-137",
+    "question": "Which is the national tree of Pakistan?",
+    "options": [
+      "Neem",
+      "Deodar",
+      "Peepul",
+      "Banyan"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-138",
+    "question": "The highest plateau in Pakistan is:",
+    "options": [
+      "Deosai Plains",
+      "Potohar Plateau",
+      "Balochistan Plateau",
+      "Tibet"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-139",
+    "question": "Who is commonly credited with inventing the practical incandescent light bulb?",
+    "options": [
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Nikola Tesla",
+      "Albert Einstein"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-140",
+    "question": "The headquarters of UNESCO is in:",
+    "options": [
+      "New York",
+      "Geneva",
+      "Paris",
+      "London"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-141",
+    "question": "Which is the largest hot desert in the world?",
+    "options": [
+      "Thar",
+      "Sahara",
+      "Gobi",
+      "Arabian"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-142",
+    "question": "Before the merger of FATA, how many total seats did the National Assembly of Pakistan have?",
+    "options": [
+      "272",
+      "300",
+      "342",
+      "400"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-143",
+    "question": "The highest mountain in the world is:",
+    "options": [
+      "K2",
+      "Mount Everest",
+      "Nanga Parbat",
+      "Broad Peak"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-144",
+    "question": "Who is known as the Father of the Nation in Pakistan?",
+    "options": [
+      "Allama Iqbal",
+      "Liaquat Ali Khan",
+      "Quaid-e-Azam",
+      "Sir Syed Ahmad Khan"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-145",
+    "question": "The national language of Pakistan is:",
+    "options": [
+      "Punjabi",
+      "Sindhi",
+      "Urdu",
+      "English"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-146",
+    "question": "The Objectives Resolution was passed in:",
+    "options": [
+      "1947",
+      "1949",
+      "1950",
+      "1956"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-147",
+    "question": "The first Constitution of Pakistan was enforced in:",
+    "options": [
+      "1947",
+      "1956",
+      "1962",
+      "1973"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-148",
+    "question": "Who was the first Governor-General of Pakistan?",
+    "options": [
+      "Liaquat Ali Khan",
+      "Quaid-e-Azam",
+      "Khawaja Nazimuddin",
+      "Ghulam Muhammad"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-149",
+    "question": "The Lahore Resolution was presented by:",
+    "options": [
+      "Quaid-e-Azam",
+      "A.K. Fazlul Haq",
+      "Liaquat Ali Khan",
+      "Allama Iqbal"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-150",
+    "question": "The national language of Pakistan is:",
+    "options": [
+      "English",
+      "Urdu",
+      "Punjabi",
+      "Sindhi"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-151",
+    "question": "The largest province of Pakistan by area is:",
+    "options": [
+      "Punjab",
+      "Sindh",
+      "Balochistan",
+      "KPK"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-152",
+    "question": "The Indus Waters Treaty was signed in:",
+    "options": [
+      "1960",
+      "1965",
+      "1970",
+      "1975"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-153",
+    "question": "The first woman Prime Minister of Pakistan was:",
+    "options": [
+      "Benazir Bhutto",
+      "Fatima Jinnah",
+      "Rana Liaquat Ali Khan",
+      "Shaheed Rani"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-154",
+    "question": "The capital of Sindh province is:",
+    "options": [
+      "Hyderabad",
+      "Karachi",
+      "Sukkur",
+      "Larkana"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-155",
+    "question": "The national flower of Pakistan is:",
+    "options": [
+      "Rose",
+      "Jasmine",
+      "Sunflower",
+      "Tulip"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-156",
+    "question": "The first Surah of the Holy Quran is:",
+    "options": [
+      "Al-Baqarah",
+      "Al-Fatiha",
+      "Al-Ikhlas",
+      "Al-Nas"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-157",
+    "question": "The number of pillars of Islam is:",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-158",
+    "question": "The longest Surah in the Holy Quran is:",
+    "options": [
+      "Al-Baqarah",
+      "Al-Imran",
+      "Al-Kausar",
+      "Al-Fatiha"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-159",
+    "question": "The first Caliph of Islam was:",
+    "options": [
+      "Hazrat Umar (RA)",
+      "Hazrat Abu Bakr (RA)",
+      "Hazrat Usman (RA)",
+      "Hazrat Ali (RA)"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-160",
+    "question": "The Battle of Badr was fought in:",
+    "options": [
+      "2 AH",
+      "3 AH",
+      "4 AH",
+      "5 AH"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-161",
+    "question": "The literal meaning of \"Hadith\" is:",
+    "options": [
+      "Information/Message",
+      "Book",
+      "Law",
+      "Prayer"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-162",
+    "question": "Which wife of the Prophet (SAW) was titled \"Umm-ul-Masakeen\"?",
+    "options": [
+      "Hazrat Zainab bint Khuzaiymah (RA)",
+      "Hazrat Ummay Salma (RA)",
+      "Hazrat Ummay Habiba (RA)",
+      "Hazrat Aisha (RA)"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-163",
+    "question": "The number of Surahs in the Holy Quran is:",
+    "options": [
+      "100",
+      "114",
+      "120",
+      "130"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-164",
+    "question": "The Prophet's (SAW) migration (Hijrat) was from Makkah to:",
+    "options": [
+      "Taif",
+      "Madinah",
+      "Jerusalem",
+      "Yemen"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-165",
+    "question": "The last Prophet of Islam is:",
+    "options": [
+      "Hazrat Isa (AS)",
+      "Hazrat Musa (AS)",
+      "Hazrat Muhammad (SAW)",
+      "Hazrat Ibrahim (AS)"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-166",
+    "question": "Which of the following is an operating system?",
+    "options": [
+      "MS Word",
+      "Windows",
+      "Excel",
+      "PowerPoint"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-167",
+    "question": "The shortcut key to paste is:",
+    "options": [
+      "Ctrl + V",
+      "Ctrl + C",
+      "Ctrl + X",
+      "Ctrl + P"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-168",
+    "question": "In MS Word, which tab is used to add a table?",
+    "options": [
+      "Home",
+      "Insert",
+      "References",
+      "Page Layout"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-169",
+    "question": "What is the full form of CPU?",
+    "options": [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Central Program Unit",
+      "Control Processing Unit"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-170",
+    "question": "An Excel workbook is a collection of:",
+    "options": [
+      "Worksheets and Charts",
+      "Only Worksheets",
+      "Only Charts",
+      "Documents"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-171",
+    "question": "Which shortcut key inserts the current date in MS Excel?",
+    "options": [
+      "Ctrl + ;",
+      "Ctrl + Shift + ;",
+      "Ctrl + T",
+      "Ctrl + D"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-172",
+    "question": "What is the full form of RAM?",
+    "options": [
+      "Read Access Memory",
+      "Random Access Memory",
+      "Read Only Memory",
+      "Random Access Module"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-173",
+    "question": "Which of the following is an email protocol?",
+    "options": [
+      "HTTP",
+      "SMTP",
+      "FTP",
+      "TCP"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-174",
+    "question": "What is the minimum typing speed required for Data Entry Operator (BS-14), according to the advertisement?",
+    "options": [
+      "30 wpm",
+      "35 wpm",
+      "40 wpm",
+      "45 wpm"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-175",
+    "question": "In MS Word, the Page Layout tab contains which of the following groups?",
+    "options": [
+      "Themes",
+      "Page Setup",
+      "Arrange",
+      "All of the above"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "ecp-176",
+    "question": "What does PDF stand for?",
+    "options": [
+      "Portable Document Format",
+      "Personal Data File",
+      "Printed Document Format",
+      "Public Data File"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-177",
+    "question": "Which of the following is valid antivirus software?",
+    "options": [
+      "Norton",
+      "Excel",
+      "Chrome",
+      "Firefox"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-178",
+    "question": "What is the full form of URL?",
+    "options": [
+      "Uniform Resource Locator",
+      "Universal Resource Link",
+      "Uniform Reference Locator",
+      "Universal Reference Link"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-179",
+    "question": "To save a document in MS Word, the shortcut key is:",
+    "options": [
+      "Ctrl + S",
+      "Ctrl + P",
+      "Ctrl + O",
+      "Ctrl + N"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-180",
+    "question": "Which of the following is an example of a web browser?",
+    "options": [
+      "Google Chrome",
+      "MS Word",
+      "Windows 10",
+      "MS Excel"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-181",
+    "question": "The Election Commission of Pakistan is established under which Article of the Constitution?",
+    "options": [
+      "Article 213",
+      "Article 218",
+      "Article 220",
+      "Article 224"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-182",
+    "question": "The Chief Election Commissioner is appointed for a term of:",
+    "options": [
+      "3 years",
+      "4 years",
+      "5 years",
+      "6 years"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-183",
+    "question": "The Election Act, 2017 was passed in:",
+    "options": [
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-184",
+    "question": "According to the Election Act, 2017, the return of election expenses must be submitted within:",
+    "options": [
+      "15 days",
+      "30 days",
+      "45 days",
+      "60 days"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-185",
+    "question": "The general elections of 2018 in Pakistan were held on:",
+    "options": [
+      "25 July 2018",
+      "25 June 2018",
+      "15 July 2018",
+      "1 August 2018"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-186",
+    "question": "Who is the constitutional head of the Election Commission?",
+    "options": [
+      "President",
+      "Prime Minister",
+      "Chief Election Commissioner",
+      "Chief Justice"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-187",
+    "question": "The Election Commission is responsible for:",
+    "options": [
+      "Conducting elections",
+      "Preparing electoral rolls",
+      "Both A and B",
+      "None of these"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-188",
+    "question": "The first general elections in Pakistan were held in:",
+    "options": [
+      "1947",
+      "1954",
+      "1970",
+      "1977"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-189",
+    "question": "How many members are there in the Election Commission of Pakistan, including the Chief Election Commissioner?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-190",
+    "question": "According to the Election Act, 2017, an appeal against the final order of an Election Tribunal lies before:",
+    "options": [
+      "Supreme Court",
+      "High Court",
+      "President",
+      "ECP"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-191",
+    "question": "What is the minimum age to be eligible as a voter in Pakistan?",
+    "options": [
+      "16 years",
+      "18 years",
+      "20 years",
+      "21 years"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-192",
+    "question": "The caretaker government is formed to:",
+    "options": [
+      "Conduct elections",
+      "Run daily affairs",
+      "Both A and B",
+      "None of these"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-193",
+    "question": "The Election Commission of Pakistan is a:",
+    "options": [
+      "Constitutional body",
+      "Statutory body",
+      "Executive body",
+      "None of these"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-194",
+    "question": "The Code of Conduct issued by ECP applies to:",
+    "options": [
+      "Political parties",
+      "Media",
+      "Candidates",
+      "All of the above"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "ecp-195",
+    "question": "What is the symbol of the Election Commission of Pakistan?",
+    "options": [
+      "Scale",
+      "Lion",
+      "Markhor",
+      "Crescent"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "ecp-196",
+    "question": "Under the Election Act, 2017, \"Government\" means:",
+    "options": [
+      "Local Government",
+      "Provincial Government",
+      "Federal Government",
+      "All of the above"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-197",
+    "question": "Under the Election Act, 2017, \"Presiding Officer\" means:",
+    "options": [
+      "A Presiding Officer appointed under the Act for a polling station",
+      "An Assistant Presiding Officer performing the functions of a Presiding Officer",
+      "Neither A nor B",
+      "Both A and B"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "ecp-198",
+    "question": "Alteration in the Election Programme is provided for under which section of the Election Act, 2017?",
+    "options": [
+      "Section 57",
+      "Section 58",
+      "Both sections",
+      "Neither section"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "ecp-199",
+    "question": "Which Surah is sometimes described in study material as the constitution of the Muslim state?",
+    "options": [
+      "Al-Baqarah",
+      "An-Nisa",
+      "Al-Ma'idah",
+      "Al-Ahzab"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "ecp-200",
+    "question": "What is the national animal of Pakistan?",
+    "options": [
+      "Markhor",
+      "Snow leopard",
+      "Indus River dolphin",
+      "Chinkara"
     ],
     "answerIndex": 0
   }
