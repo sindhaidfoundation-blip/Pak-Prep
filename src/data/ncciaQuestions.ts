@@ -1101,5 +1101,1105 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "9"
     ],
     "answerIndex": 1
+  },
+  {
+    "id": "nccia-101",
+    "question": "OSI model mein kitni layers hoti hain?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-102",
+    "question": "Which device operates at the Data Link Layer?",
+    "options": [
+      "Router",
+      "Switch",
+      "Hub",
+      "Repeater"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-103",
+    "question": "What does DNS stand for?",
+    "options": [
+      "Domain Name System",
+      "Data Network Service",
+      "Digital Node System",
+      "Domain Node Server"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-104",
+    "question": "Which of these is an asymmetric encryption algorithm?",
+    "options": [
+      "AES",
+      "DES",
+      "RSA",
+      "Blowfish"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-105",
+    "question": "What is the port number for HTTPS?",
+    "options": [
+      "80",
+      "443",
+      "21",
+      "25"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-106",
+    "question": "Which attack tricks users into revealing passwords via fake websites?",
+    "options": [
+      "DDoS",
+      "Phishing",
+      "SQL Injection",
+      "Sniffing"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-107",
+    "question": "What does LAN stand for?",
+    "options": [
+      "Local Area Network",
+      "Long Area Network",
+      "Large Access Node",
+      "Linked Area Network"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-108",
+    "question": "Which protocol translates IP addresses to MAC addresses?",
+    "options": [
+      "ARP",
+      "DNS",
+      "DHCP",
+      "FTP"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-109",
+    "question": "What is the main purpose of antivirus software?",
+    "options": [
+      "Speed up the network",
+      "Detect and remove malware",
+      "Compress files",
+      "Encrypt data"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-110",
+    "question": "Which topology connects every device to every other device?",
+    "options": [
+      "Star",
+      "Bus",
+      "Mesh",
+      "Ring"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-111",
+    "question": "What does TCP stand for?",
+    "options": [
+      "Transmission Control Protocol",
+      "Transfer Control Process",
+      "Total Communication Protocol",
+      "Transmission Code Protocol"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-112",
+    "question": "Which of these is a valid IPv4 address?",
+    "options": [
+      "192.168.1.1",
+      "300.1.1.1",
+      "192.168.1",
+      "192.168.1.1.1"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-113",
+    "question": "What is a subnet mask used for?",
+    "options": [
+      "Encrypting data",
+      "Dividing an IP network into subnets",
+      "Compressing data",
+      "Routing emails"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-114",
+    "question": "Which of the following is a wireless security protocol?",
+    "options": [
+      "WPA2",
+      "HTTP",
+      "FTP",
+      "SMTP"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-115",
+    "question": "What does a hub do?",
+    "options": [
+      "Routes data between networks",
+      "Broadcasts data to all connected devices",
+      "Encrypts data",
+      "Filters spam"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-116",
+    "question": "Which attack floods a server with traffic?",
+    "options": [
+      "Phishing",
+      "DDoS",
+      "Spoofing",
+      "Keylogging"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-117",
+    "question": "What is the function of DHCP?",
+    "options": [
+      "Assign IP addresses automatically",
+      "Encrypt data",
+      "Route packets",
+      "Filter traffic"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-118",
+    "question": "Which of the following is a secure file transfer protocol?",
+    "options": [
+      "FTP",
+      "SFTP",
+      "HTTP",
+      "Telnet"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-119",
+    "question": "What does MAC stand for in networking?",
+    "options": [
+      "Media Access Control",
+      "Machine Access Code",
+      "Multiple Access Channel",
+      "Media Access Code"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-120",
+    "question": "Which OSI layer is closest to the user?",
+    "options": [
+      "Application Layer",
+      "Physical Layer",
+      "Network Layer",
+      "Transport Layer"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-121",
+    "question": "What is 4! (4 factorial)?",
+    "options": [
+      "12",
+      "24",
+      "16",
+      "8"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-122",
+    "question": "In how many ways can 3 items be chosen from 6 items?",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "24"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-123",
+    "question": "Which of these is a regression algorithm?",
+    "options": [
+      "K-Means",
+      "Linear Regression",
+      "PCA",
+      "Apriori"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-124",
+    "question": "What is the probability of getting a tail in a fair coin toss?",
+    "options": [
+      "0",
+      "0.5",
+      "1",
+      "2"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-125",
+    "question": "What does overfitting mean in machine learning?",
+    "options": [
+      "A model performs well on training data but poorly on new data",
+      "A model performs poorly on all data",
+      "A model is too simple",
+      "A model has no parameters"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-126",
+    "question": "What is the probability of rolling a 3 on a fair die?",
+    "options": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-127",
+    "question": "Which of these is an example of a large language model (LLM)?",
+    "options": [
+      "GPT",
+      "SQL",
+      "HTML",
+      "XML"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-128",
+    "question": "In how many ways can 4 people be arranged in a line?",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "24"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "nccia-129",
+    "question": "What is the value of 6C2?",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "30"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-130",
+    "question": "Which of these is a classification algorithm?",
+    "options": [
+      "Logistic Regression",
+      "Linear Regression",
+      "K-Means",
+      "PCA"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-131",
+    "question": "What is the probability of getting a sum of 11 with two dice?",
+    "options": [
+      "1/18",
+      "1/36",
+      "1/12",
+      "1/9"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-132",
+    "question": "What does NLP stand for in AI?",
+    "options": [
+      "Natural Language Processing",
+      "Neural Learning Process",
+      "Network Logic Protocol",
+      "Node Link Protocol"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-133",
+    "question": "What is the value of 7C7?",
+    "options": [
+      "0",
+      "1",
+      "7",
+      "49"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-134",
+    "question": "Which of these is used for dimensionality reduction?",
+    "options": [
+      "PCA",
+      "Linear Regression",
+      "Decision Tree",
+      "SVM"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-135",
+    "question": "What is the probability of getting two heads in two coin tosses?",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "1"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-136",
+    "question": "What does SQL stand for?",
+    "options": [
+      "Structured Query Language",
+      "Simple Query Language",
+      "Standard Query Logic",
+      "System Query Language"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-137",
+    "question": "Which SQL command is used to add new records?",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-138",
+    "question": "What is a tuple in a relational database?",
+    "options": [
+      "A row",
+      "A column",
+      "A table",
+      "A key"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-139",
+    "question": "What is an attribute in an ER model?",
+    "options": [
+      "A property of an entity",
+      "A relationship",
+      "A table",
+      "A key"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-140",
+    "question": "Which of these is a DDL command?",
+    "options": [
+      "CREATE",
+      "SELECT",
+      "INSERT",
+      "UPDATE"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-141",
+    "question": "What is the purpose of a unique constraint?",
+    "options": [
+      "To allow duplicate non-NULL values",
+      "To prevent duplicate values",
+      "To encrypt data",
+      "To sort data"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-142",
+    "question": "What is a relational database?",
+    "options": [
+      "Data stored in tables with relationships",
+      "Data stored only in separate files",
+      "Data stored only in graphs",
+      "Data stored only in arrays"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-143",
+    "question": "In an ER diagram, what does a rectangle represent?",
+    "options": [
+      "An entity",
+      "An attribute",
+      "A relationship",
+      "A key"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-144",
+    "question": "What is the purpose of a foreign key?",
+    "options": [
+      "To link related tables",
+      "To encrypt data",
+      "To sort data",
+      "To back up data"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-145",
+    "question": "Which of these is a type of join in SQL?",
+    "options": [
+      "INNER JOIN",
+      "OUTER JOIN",
+      "LEFT JOIN",
+      "All of the above"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "nccia-146",
+    "question": "What is a candidate key?",
+    "options": [
+      "A minimal set of attributes that uniquely identifies a record",
+      "A key that can have duplicate values",
+      "A key used for encryption",
+      "A key used for sorting"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-147",
+    "question": "What is data redundancy?",
+    "options": [
+      "Duplication of data",
+      "Encryption of data",
+      "Compression of data",
+      "Deletion of data"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-148",
+    "question": "Which of these is a NoSQL database?",
+    "options": [
+      "MongoDB",
+      "MySQL",
+      "Oracle Database",
+      "SQL Server"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-149",
+    "question": "What is an entity set?",
+    "options": [
+      "A collection of similar entities",
+      "A collection of attributes",
+      "A collection of keys",
+      "A collection of tables"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-150",
+    "question": "What is the purpose of the ALTER command in SQL?",
+    "options": [
+      "To modify a database object’s structure",
+      "To delete records",
+      "To insert records",
+      "To retrieve records"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-151",
+    "question": "In a one-to-many relationship, one record in Table A can relate to:",
+    "options": [
+      "One record in Table B only",
+      "Many records in Table B",
+      "No records in Table B",
+      "All records in Table B necessarily"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-152",
+    "question": "What is a schema in a database?",
+    "options": [
+      "The structure of the database",
+      "The data values only",
+      "A key",
+      "A relationship"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-153",
+    "question": "Which of these is a type of attribute in an ER model?",
+    "options": [
+      "Simple",
+      "Composite",
+      "Multivalued",
+      "All of the above"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "nccia-154",
+    "question": "What is the purpose of the DISTINCT keyword in SQL?",
+    "options": [
+      "To return distinct rows and eliminate duplicate result rows",
+      "To add duplicate rows",
+      "To sort data",
+      "To encrypt data"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-155",
+    "question": "What is a surrogate key?",
+    "options": [
+      "An artificial key used to identify a record",
+      "A natural key derived from real-world data",
+      "A foreign key only",
+      "A composite key only"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-156",
+    "question": "What is a bus topology?",
+    "options": [
+      "All devices connect to a single backbone cable",
+      "All devices connect to a central hub",
+      "All devices connect in a ring",
+      "All devices connect directly to one another"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-157",
+    "question": "What is packet switching?",
+    "options": [
+      "Data is divided into packets and sent across a network",
+      "A dedicated path is established for the entire communication",
+      "Data is always sent as one block",
+      "Data is encrypted before transmission"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-158",
+    "question": "What is the standard frequency of AC mains power in Pakistan?",
+    "options": [
+      "50 Hz",
+      "60 Hz",
+      "100 Hz",
+      "25 Hz"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-159",
+    "question": "Which of these is a digital pulse modulation technique?",
+    "options": [
+      "AM",
+      "FM",
+      "PCM",
+      "PM"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-160",
+    "question": "What is the SI unit of electrical resistance?",
+    "options": [
+      "Volt",
+      "Ampere",
+      "Ohm",
+      "Watt"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-161",
+    "question": "What is a mesh topology?",
+    "options": [
+      "Every device is connected to every other device",
+      "All devices connect to a central hub",
+      "All devices share a single bus",
+      "Devices connect in a ring"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-162",
+    "question": "What is the SI unit of electric current?",
+    "options": [
+      "Volt",
+      "Ampere",
+      "Ohm",
+      "Watt"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-163",
+    "question": "What is circuit switching?",
+    "options": [
+      "A dedicated communication path is established",
+      "Data is divided into independently routed packets",
+      "Data is always broadcast to all devices",
+      "Data is encrypted"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-164",
+    "question": "What is the difference between analog and digital signals?",
+    "options": [
+      "Analog is continuous, while digital is discrete",
+      "Analog is discrete, while digital is continuous",
+      "Both are always continuous",
+      "Both are always discrete"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-165",
+    "question": "What is the SI unit of electrical power?",
+    "options": [
+      "Volt",
+      "Ampere",
+      "Ohm",
+      "Watt"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "nccia-166",
+    "question": "What is the Waterfall model?",
+    "options": [
+      "A sequential software development model",
+      "An iterative model",
+      "A testing model only",
+      "A design model only"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-167",
+    "question": "What is Agile methodology?",
+    "options": [
+      "An iterative and incremental approach",
+      "A strictly sequential approach",
+      "A testing approach only",
+      "A design approach only"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-168",
+    "question": "What is a use case diagram?",
+    "options": [
+      "A diagram showing interactions between actors and a system",
+      "A database schema diagram",
+      "A network topology diagram",
+      "A class structure diagram"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-169",
+    "question": "What is unit testing?",
+    "options": [
+      "Testing individual components or units",
+      "Testing the entire system",
+      "Testing only component integration",
+      "Testing only system performance"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-170",
+    "question": "What is the Spiral model?",
+    "options": [
+      "A risk-driven iterative software development model",
+      "A strictly sequential model",
+      "A testing model only",
+      "A design model only"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-171",
+    "question": "What is regression testing?",
+    "options": [
+      "Testing to ensure changes have not broken existing functionality",
+      "Testing only brand-new features",
+      "Testing only performance",
+      "Testing only security"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-172",
+    "question": "What is a class diagram?",
+    "options": [
+      "A diagram showing classes and their relationships",
+      "A use case diagram",
+      "A network diagram",
+      "A deployment-only diagram"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-173",
+    "question": "What is black-box testing?",
+    "options": [
+      "Testing software without relying on knowledge of its internal code",
+      "Testing with full knowledge of the internal code",
+      "Testing performance only",
+      "Testing security only"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-174",
+    "question": "What is white-box testing?",
+    "options": [
+      "Testing with knowledge of the software’s internal structure or code",
+      "Testing without knowledge of the internal code",
+      "Testing performance only",
+      "Testing security only"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-175",
+    "question": "What is a prototype in software engineering?",
+    "options": [
+      "An early sample or model of the software",
+      "The final released product",
+      "A test case",
+      "A design document only"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-176",
+    "question": "What is the national animal of Pakistan?",
+    "options": [
+      "Lion",
+      "Markhor",
+      "Tiger",
+      "Elephant"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-177",
+    "question": "Which is the largest desert in the world by area?",
+    "options": [
+      "Sahara",
+      "Antarctica",
+      "Gobi",
+      "Arabian"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-178",
+    "question": "What is the chemical symbol for gold?",
+    "options": [
+      "Au",
+      "Ag",
+      "Fe",
+      "Cu"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-179",
+    "question": "Who is known as the Father of the Nation in Pakistan?",
+    "options": [
+      "Allama Iqbal",
+      "Quaid-e-Azam Muhammad Ali Jinnah",
+      "Liaquat Ali Khan",
+      "Sir Syed Ahmad Khan"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-180",
+    "question": "What is the capital of France?",
+    "options": [
+      "London",
+      "Paris",
+      "Berlin",
+      "Rome"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-181",
+    "question": "Which is the hardest naturally occurring substance?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Diamond",
+      "Silver"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-182",
+    "question": "What is the largest mammal in the world?",
+    "options": [
+      "Elephant",
+      "Blue whale",
+      "Giraffe",
+      "Hippopotamus"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-183",
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Earth",
+      "Mars"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-184",
+    "question": "What is the national language of Pakistan?",
+    "options": [
+      "English",
+      "Urdu",
+      "Punjabi",
+      "Sindhi"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-185",
+    "question": "Which is the smallest continent by land area?",
+    "options": [
+      "Europe",
+      "Australia",
+      "Antarctica",
+      "South America"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-186",
+    "question": "What is the chemical symbol for sodium?",
+    "options": [
+      "Na",
+      "S",
+      "So",
+      "N"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-187",
+    "question": "Who is commonly credited with inventing the practical telephone?",
+    "options": [
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Nikola Tesla",
+      "Guglielmo Marconi"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-188",
+    "question": "Which is the largest country in the world by area?",
+    "options": [
+      "China",
+      "United States",
+      "Russia",
+      "Canada"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-189",
+    "question": "Which is the highest mountain above sea level?",
+    "options": [
+      "K2",
+      "Mount Everest",
+      "Nanga Parbat",
+      "Kangchenjunga"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-190",
+    "question": "What is the currency of Japan?",
+    "options": [
+      "Yuan",
+      "Yen",
+      "Won",
+      "Ringgit"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-191",
+    "question": "Choose the synonym of “brave”.",
+    "options": [
+      "Cowardly",
+      "Courageous",
+      "Weak",
+      "Timid"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-192",
+    "question": "Choose the antonym of “ancient”.",
+    "options": [
+      "Old",
+      "Modern",
+      "Antique",
+      "Past"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-193",
+    "question": "Complete the sentence: “They ___ playing cricket since morning.”",
+    "options": [
+      "is",
+      "are",
+      "have been",
+      "was"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-194",
+    "question": "Choose the idiom that means “to start a task”.",
+    "options": [
+      "Get going",
+      "Get up",
+      "Get out",
+      "Get over"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-195",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "She is more taller than me.",
+      "She is taller than me.",
+      "She is tallest than me.",
+      "She is more tall than me."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-196",
+    "question": "What is the mean of 5, 10, 15, 20, and 25?",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-197",
+    "question": "What is the median of 2, 4, 6, 8, and 10?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-198",
+    "question": "If a car travels 80 km in 2 hours, what is its average speed?",
+    "options": [
+      "20 km/h",
+      "40 km/h",
+      "60 km/h",
+      "80 km/h"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-199",
+    "question": "What is the probability of rolling an odd number on a fair six-sided die?",
+    "options": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-200",
+    "question": "What is the mode of 1, 2, 2, 3, and 4?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answerIndex": 1
   }
 ];
