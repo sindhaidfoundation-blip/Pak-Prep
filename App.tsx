@@ -19,7 +19,7 @@ export default function App(){
  useEffect(()=>{getProgress().then(setProgress)},[]);
  const persist=async(next:Progress)=>{setProgress(next);await saveProgress(next)};
  const toggle=async(id:string)=>{const bookmarks=progress.bookmarks.includes(id)?progress.bookmarks.filter(x=>x!==id):[...progress.bookmarks,id];await persist({...progress,bookmarks});};
- const activeQuestions=useMemo(()=>practiceQuestions.filter(q=>(!selectedMcqSubject||q.subject===selectedMcqSubject||(selectedMcqSubject==='Pakistan Affairs'&&q.subject==='Pakistan Studies')||(selectedMcqSubject==='Pakistan Studies'&&q.subject==='Pakistan Affairs')||(selectedMcqSubject==='Computer'&&q.subject==='Computer Science')||(selectedMcqSubject==='G.K'&&q.subject==='General Knowledge')||(selectedMcqSubject==='Islamiat'&&q.subject==='Islamic Studies'))&&(!englishCategory||q.category===englishCategory)),[selectedMcqSubject,englishCategory]);
+ const activeQuestions=useMemo(()=>practiceQuestions.filter(q=>(!selectedMcqSubject||q.subject===selectedMcqSubject||(selectedMcqSubject==='Pakistan Affairs'&&q.subject==='Pakistan Studies')||(selectedMcqSubject==='Pakistan Studies'&&q.subject==='Pakistan Affairs')||(selectedMcqSubject==='Computer'&&q.subject==='Computer Science')||(selectedMcqSubject==='Computer Science'&&q.subject==='Computer')||(selectedMcqSubject==='G.K'&&q.subject==='General Knowledge')||(selectedMcqSubject==='Islamiat'&&q.subject==='Islamic Studies')||(selectedMcqSubject==='Islamic Studies'&&q.subject==='Islamiat'))&&(!englishCategory||q.category===englishCategory)),[selectedMcqSubject,englishCategory]);
  const englishCategories=useMemo(()=>Array.from(new Set(practiceQuestions.filter(q=>q.subject==='English'&&q.category).map(q=>q.category as string))).sort(),[]);
  const startQuiz=(subject:string|null=null,category:string|null=null)=>{setSelectedMcqSubject(subject);setEnglishCategory(category);setAnswers({});setQuizFinished(false);setTab('Quiz')};
  const answer=(id:string,i:number)=>{if(quizFinished)return;setAnswers(prev=>({...prev,[id]:i}))};
@@ -41,7 +41,10 @@ export default function App(){
   {label:'World Affairs',subject:'World Affairs',icon:'🌐',color:'#FFF2DC'},
   {label:'Current Affairs',subject:'Current Affairs',icon:'📰',color:'#F0E9FF'},
   {label:'Accounting',subject:'Accounting',icon:'🧾',color:'#E3F7FA'},
-  {label:'Sociology',subject:'Sociology',icon:'👥',color:'#FCEAF0'}
+  {label:'Sociology',subject:'Sociology',icon:'👥',color:'#FCEAF0'},
+  {label:'NCCIA',subject:'NCCIA',icon:'🛡️',color:'#E7F8EC'},
+  {label:'World Affairs',subject:'World Affairs',icon:'🌐',color:'#FFF2DC'},
+  {label:'Accounting',subject:'Accounting',icon:'🧾',color:'#E3F7FA'}
  ];
  const indexOfQuestion=(id:string)=>activeQuestions.findIndex(q=>q.id===id);
  const MCQs=()=>{
