@@ -3829,5 +3829,1105 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "Helpful"
     ],
     "answerIndex": 1
+  },
+  {
+    "id": "nccia-401",
+    "question": "How many pillars of Islam are there?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-402",
+    "question": "What is the first pillar of Islam?",
+    "options": [
+      "Salah",
+      "Shahadah",
+      "Zakat",
+      "Sawm"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-403",
+    "question": "How many times a day is Salah obligatory?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-404",
+    "question": "What is the holy book of Islam?",
+    "options": [
+      "Torah",
+      "Bible",
+      "Quran",
+      "Zabur"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-405",
+    "question": "In which month do Muslims fast?",
+    "options": [
+      "Shawwal",
+      "Ramadan",
+      "Rajab",
+      "Muharram"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-406",
+    "question": "What is the pilgrimage to Makkah called?",
+    "options": [
+      "Umrah",
+      "Hajj",
+      "Ziyarat",
+      "Sadaqah"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-407",
+    "question": "What is the standard Zakat rate on eligible savings and other qualifying wealth held for one lunar year?",
+    "options": [
+      "1%",
+      "2.5%",
+      "5%",
+      "10%"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-408",
+    "question": "Who is the final Prophet in Islam?",
+    "options": [
+      "Prophet Isa (AS)",
+      "Prophet Musa (AS)",
+      "Prophet Muhammad (PBUH)",
+      "Prophet Ibrahim (AS)"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-409",
+    "question": "In which city was Prophet Muhammad (PBUH) born?",
+    "options": [
+      "Madinah",
+      "Makkah",
+      "Taif",
+      "Jerusalem"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-410",
+    "question": "Which mosque is traditionally regarded as the first mosque built in Islam?",
+    "options": [
+      "Masjid-e-Nabawi",
+      "Masjid-e-Quba",
+      "Masjid-e-Aqsa",
+      "Masjid-e-Haram"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-411",
+    "question": "How many Surahs are in the Quran?",
+    "options": [
+      "100",
+      "110",
+      "114",
+      "120"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-412",
+    "question": "What is the first Surah of the Quran?",
+    "options": [
+      "Surah Al-Baqarah",
+      "Surah Al-Fatiha",
+      "Surah Al-Ikhlas",
+      "Surah Al-Nas"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-413",
+    "question": "What is the longest Surah of the Quran?",
+    "options": [
+      "Surah Al-Fatiha",
+      "Surah Al-Baqarah",
+      "Surah Al-Imran",
+      "Surah Al-Nisa"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-414",
+    "question": "Who was the first Caliph of Islam?",
+    "options": [
+      "Hazrat Umar (RA)",
+      "Hazrat Abu Bakr (RA)",
+      "Hazrat Uthman (RA)",
+      "Hazrat Ali (RA)"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-415",
+    "question": "Who was the second Caliph of Islam?",
+    "options": [
+      "Hazrat Abu Bakr (RA)",
+      "Hazrat Umar (RA)",
+      "Hazrat Uthman (RA)",
+      "Hazrat Ali (RA)"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-416",
+    "question": "Which angel brought revelation to Prophet Muhammad (PBUH)?",
+    "options": [
+      "Hazrat Mikail (AS)",
+      "Hazrat Jibrail (AS)",
+      "Hazrat Israfil (AS)",
+      "Hazrat Izrail (AS)"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-417",
+    "question": "In which direction do Muslims face during Salah?",
+    "options": [
+      "East",
+      "West",
+      "Towards the Kaaba",
+      "Towards Madinah"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-418",
+    "question": "Which night is popularly known as the Night of Forgiveness in South Asian Muslim tradition?",
+    "options": [
+      "Shab-e-Barat",
+      "Shab-e-Qadr",
+      "Shab-e-Miraj",
+      "Shab-e-Jumma"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-419",
+    "question": "In which Islamic month did the Battle of Badr take place?",
+    "options": [
+      "Ramadan",
+      "Shawwal",
+      "Muharram",
+      "Rajab"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-420",
+    "question": "What is the meaning of Islam?",
+    "options": [
+      "Submission to God and peace",
+      "War",
+      "Prayer",
+      "Charity"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-421",
+    "question": "How many obligatory (Fard) Rakats are in Fajr prayer?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-422",
+    "question": "How many obligatory (Fard) Rakats are in Maghrib prayer?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-423",
+    "question": "What was the name of Prophet Muhammad's (PBUH) mother?",
+    "options": [
+      "Hazrat Aminah",
+      "Hazrat Khadijah",
+      "Hazrat Fatimah",
+      "Hazrat Ayesha"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-424",
+    "question": "What was the name of Prophet Muhammad's (PBUH) father?",
+    "options": [
+      "Abdullah",
+      "Abu Talib",
+      "Abdul Muttalib",
+      "Hamza"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-425",
+    "question": "Which Surah is commonly referred to as the “Heart of the Quran”?",
+    "options": [
+      "Surah Al-Fatiha",
+      "Surah Yaseen",
+      "Surah Al-Ikhlas",
+      "Surah Al-Kausar"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-426",
+    "question": "What is the first month of the Islamic calendar?",
+    "options": [
+      "Ramadan",
+      "Muharram",
+      "Shawwal",
+      "Rajab"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-427",
+    "question": "What is the last month of the Islamic calendar?",
+    "options": [
+      "Muharram",
+      "Ramadan",
+      "Dhul Hijjah",
+      "Shawwal"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-428",
+    "question": "How many days are there in an Islamic lunar month?",
+    "options": [
+      "28 or 29",
+      "29 or 30",
+      "30 or 31",
+      "31 or 32"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-429",
+    "question": "According to a well-known hadith, what may be granted to a person who fasts Ramadan with faith and seeking reward?",
+    "options": [
+      "Forgiveness of previous sins",
+      "Wealth",
+      "Good health",
+      "Knowledge"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-430",
+    "question": "What is the name of the well near the Kaaba?",
+    "options": [
+      "Zamzam",
+      "Kausar",
+      "Salsabil",
+      "Tasneem"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-431",
+    "question": "What is the capital of Italy?",
+    "options": [
+      "Milan",
+      "Rome",
+      "Venice",
+      "Naples"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-432",
+    "question": "What is the capital of Spain?",
+    "options": [
+      "Barcelona",
+      "Madrid",
+      "Valencia",
+      "Seville"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-433",
+    "question": "What is the capital of Russia?",
+    "options": [
+      "St. Petersburg",
+      "Moscow",
+      "Kazan",
+      "Novosibirsk"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-434",
+    "question": "What is the capital of Canada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-435",
+    "question": "What is the capital of Brazil?",
+    "options": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Brasília",
+      "Salvador"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-436",
+    "question": "What is the largest island in the world, excluding continental landmasses?",
+    "options": [
+      "Greenland",
+      "Madagascar",
+      "Borneo",
+      "Sumatra"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-437",
+    "question": "Which continent contains the coldest place on Earth?",
+    "options": [
+      "Arctic",
+      "Antarctica",
+      "Siberia",
+      "Alaska"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-438",
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-439",
+    "question": "Who discovered penicillin?",
+    "options": [
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Robert Koch",
+      "Edward Jenner"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-440",
+    "question": "What is the chemical symbol for iron?",
+    "options": [
+      "Fe",
+      "Ir",
+      "In",
+      "F"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-441",
+    "question": "Which is the largest planet in the solar system?",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Neptune",
+      "Uranus"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-442",
+    "question": "What is traditionally recognized as the national sport of Pakistan?",
+    "options": [
+      "Cricket",
+      "Field hockey",
+      "Football",
+      "Squash"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-443",
+    "question": "In which year did Pakistan gain independence?",
+    "options": [
+      "1945",
+      "1946",
+      "1947",
+      "1948"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-444",
+    "question": "What is the capital of Germany?",
+    "options": [
+      "Munich",
+      "Berlin",
+      "Hamburg",
+      "Frankfurt"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-445",
+    "question": "Which is the deepest ocean?",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Pacific",
+      "Arctic"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-446",
+    "question": "What is the chemical symbol for silver?",
+    "options": [
+      "Ag",
+      "Au",
+      "Si",
+      "Sr"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-447",
+    "question": "Who was the first Prime Minister of Pakistan?",
+    "options": [
+      "Liaquat Ali Khan",
+      "Khawaja Nazimuddin",
+      "Muhammad Ali Bogra",
+      "Chaudhry Muhammad Ali"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-448",
+    "question": "Which is the largest lake in the world by surface area?",
+    "options": [
+      "Lake Superior",
+      "Caspian Sea",
+      "Lake Victoria",
+      "Lake Baikal"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-449",
+    "question": "What is the capital of Saudi Arabia?",
+    "options": [
+      "Jeddah",
+      "Riyadh",
+      "Mecca",
+      "Medina"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-450",
+    "question": "What is the capital of China?",
+    "options": [
+      "Shanghai",
+      "Beijing",
+      "Hong Kong",
+      "Guangzhou"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-451",
+    "question": "Which is the largest continent by area?",
+    "options": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-452",
+    "question": "What is the approximate speed of light in a vacuum?",
+    "options": [
+      "3 × 10^8 m/s",
+      "3 × 10^6 m/s",
+      "3 × 10^10 m/s",
+      "3 × 10^5 m/s"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-453",
+    "question": "What is the chemical symbol for sodium?",
+    "options": [
+      "Na",
+      "S",
+      "So",
+      "N"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-454",
+    "question": "Which is the smallest prime number?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-455",
+    "question": "What is the capital of Turkey?",
+    "options": [
+      "Istanbul",
+      "Ankara",
+      "Izmir",
+      "Bursa"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-456",
+    "question": "Which country gifted the Statue of Liberty to the USA?",
+    "options": [
+      "UK",
+      "France",
+      "Germany",
+      "Italy"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-457",
+    "question": "What is the largest island in the world, excluding continental landmasses?",
+    "options": [
+      "Greenland",
+      "Madagascar",
+      "Borneo",
+      "Sumatra"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-458",
+    "question": "Which continent contains the coldest place on Earth?",
+    "options": [
+      "Arctic",
+      "Antarctica",
+      "Siberia",
+      "Alaska"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-459",
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-460",
+    "question": "Which is the largest bay in the world?",
+    "options": [
+      "Bay of Bengal",
+      "Hudson Bay",
+      "Bay of Biscay",
+      "Gulf of Mexico"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-461",
+    "question": "Who discovered penicillin?",
+    "options": [
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Robert Koch",
+      "Edward Jenner"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-462",
+    "question": "What is the chemical symbol for iron?",
+    "options": [
+      "Fe",
+      "Ir",
+      "In",
+      "F"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-463",
+    "question": "Which is the largest planet in the solar system?",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Neptune",
+      "Uranus"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-464",
+    "question": "What is traditionally recognized as the national sport of Pakistan?",
+    "options": [
+      "Cricket",
+      "Field hockey",
+      "Football",
+      "Squash"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-465",
+    "question": "In which year did Pakistan gain independence?",
+    "options": [
+      "1945",
+      "1946",
+      "1947",
+      "1948"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-466",
+    "question": "What is the capital of Germany?",
+    "options": [
+      "Munich",
+      "Berlin",
+      "Hamburg",
+      "Frankfurt"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-467",
+    "question": "Which is the deepest ocean?",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Pacific",
+      "Arctic"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-468",
+    "question": "What is the chemical symbol for silver?",
+    "options": [
+      "Ag",
+      "Au",
+      "Si",
+      "Sr"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-469",
+    "question": "Who was the first Prime Minister of Pakistan?",
+    "options": [
+      "Liaquat Ali Khan",
+      "Khawaja Nazimuddin",
+      "Muhammad Ali Bogra",
+      "Chaudhry Muhammad Ali"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-470",
+    "question": "Which is the largest lake in the world by surface area?",
+    "options": [
+      "Lake Superior",
+      "Caspian Sea",
+      "Lake Victoria",
+      "Lake Baikal"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-471",
+    "question": "Choose the synonym of “meticulous”.",
+    "options": [
+      "Careless",
+      "Careful",
+      "Hasty",
+      "Rough"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-472",
+    "question": "Choose the antonym of “transparent”.",
+    "options": [
+      "Clear",
+      "Opaque",
+      "Visible",
+      "Bright"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-473",
+    "question": "Complete the sentence: “Hardly had I reached the station ___ the train left.”",
+    "options": [
+      "than",
+      "when",
+      "then",
+      "that"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-474",
+    "question": "Complete the sentence: “No sooner had he arrived ___ he was asked to leave.”",
+    "options": [
+      "than",
+      "when",
+      "then",
+      "that"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-475",
+    "question": "What does the idiom “To let the cat out of the bag” mean?",
+    "options": [
+      "To reveal a secret",
+      "To free a cat",
+      "To hide something",
+      "To buy a cat"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-476",
+    "question": "What does the idiom “A blessing in disguise” mean?",
+    "options": [
+      "A hidden benefit",
+      "A curse",
+      "A disguise",
+      "A blessing"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-477",
+    "question": "Choose the synonym of “diligent”.",
+    "options": [
+      "Lazy",
+      "Hardworking",
+      "Idle",
+      "Slow"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-478",
+    "question": "What is the antonym of “scarce”?",
+    "options": [
+      "Rare",
+      "Abundant",
+      "Limited",
+      "Few"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-479",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "The news are good.",
+      "The news is good.",
+      "The news were good.",
+      "The news have good."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-480",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "Mathematics are my favorite subject.",
+      "Mathematics is my favorite subject.",
+      "Mathematics were my favorite subject.",
+      "Mathematics have my favorite subject."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-481",
+    "question": "Choose the synonym of “candid”.",
+    "options": [
+      "Honest",
+      "Dishonest",
+      "Secretive",
+      "Shy"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-482",
+    "question": "What is the antonym of “benevolent”?",
+    "options": [
+      "Kind",
+      "Malevolent",
+      "Generous",
+      "Helpful"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-483",
+    "question": "Choose the correct word: “The ___ of the story is that honesty matters.”",
+    "options": [
+      "moral",
+      "morale",
+      "morral",
+      "morral"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-484",
+    "question": "Choose the correct word: “He has a strong ___.”",
+    "options": [
+      "moral",
+      "morale",
+      "morral",
+      "morral"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-485",
+    "question": "What does “Text Completion” generally require?",
+    "options": [
+      "Filling in the blanks",
+      "Writing an essay",
+      "Reading aloud",
+      "Translating"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-486",
+    "question": "What does “Sentence Equivalence” test?",
+    "options": [
+      "Selecting two choices that produce sentences with similar meanings",
+      "Finding antonyms",
+      "Writing sentences",
+      "Translating sentences"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-487",
+    "question": "Choose the synonym of “obsolete”.",
+    "options": [
+      "Modern",
+      "Outdated",
+      "New",
+      "Fresh"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-488",
+    "question": "Choose the antonym of “expand”.",
+    "options": [
+      "Grow",
+      "Contract",
+      "Increase",
+      "Enlarge"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-489",
+    "question": "Complete the sentence: “Neither of the boys ___ present.”",
+    "options": [
+      "were",
+      "was",
+      "are",
+      "have"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-490",
+    "question": "Complete the sentence: “Each of the students ___ a book.”",
+    "options": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-491",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "I have visited Paris last year.",
+      "I visited Paris last year.",
+      "I had visited Paris last year.",
+      "I visit Paris last year."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-492",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "She suggested me to go.",
+      "She suggested that I should go.",
+      "She suggested me go.",
+      "She suggested I go."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-493",
+    "question": "Choose the synonym of “vivid”.",
+    "options": [
+      "Dull",
+      "Bright",
+      "Dark",
+      "Faint"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-494",
+    "question": "What is the antonym of “optimistic”?",
+    "options": [
+      "Hopeful",
+      "Pessimistic",
+      "Positive",
+      "Confident"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-495",
+    "question": "Choose the correct spelling.",
+    "options": [
+      "Occasion",
+      "Ocasion",
+      "Occassion",
+      "Ocation"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-496",
+    "question": "Choose the correct spelling.",
+    "options": [
+      "Recieve",
+      "Receive",
+      "Receeve",
+      "Receve"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-497",
+    "question": "Choose the synonym of “rapid”.",
+    "options": [
+      "Slow",
+      "Fast",
+      "Steady",
+      "Late"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-498",
+    "question": "What is the antonym of “difficult”?",
+    "options": [
+      "Hard",
+      "Easy",
+      "Tough",
+      "Complex"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-499",
+    "question": "What is the antonym of “generous”?",
+    "options": [
+      "Kind",
+      "Miserly",
+      "Giving",
+      "Helpful"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-500",
+    "question": "Complete the sentence: “If I ___ rich, I would travel the world.”",
+    "options": [
+      "am",
+      "was",
+      "were",
+      "be"
+    ],
+    "answerIndex": 2
   }
 ];
