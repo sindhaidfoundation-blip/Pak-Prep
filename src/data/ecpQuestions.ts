@@ -2632,4 +2632,456 @@ export const ecpQuestions: EcpQuestion[] = [
     "answerIndex": 0,
     "id": "ecp-239"
   }
+,
+  {
+    "question": "Synonym of \"Futile\":",
+    "options": [
+      "Useful",
+      "Useless",
+      "Important",
+      "Strong"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-240"
+  },
+  {
+    "question": "Antonym of \"Brave\":",
+    "options": [
+      "Courageous",
+      "Cowardly",
+      "Bold",
+      "Fearless"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-241"
+  },
+  {
+    "question": "She is capable _____ handling the project.",
+    "options": [
+      "to",
+      "of",
+      "for",
+      "with"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-242"
+  },
+  {
+    "question": "The plural of \"Datum\" is:",
+    "options": [
+      "Datums",
+      "Data",
+      "Datas",
+      "Datum"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-243"
+  },
+  {
+    "question": "A speech made without preparation is called:",
+    "options": [
+      "Prepared speech",
+      "Extempore",
+      "Debate",
+      "Lecture"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-244"
+  },
+  {
+    "question": "Passive voice of \"The teacher is teaching the students\":",
+    "options": [
+      "The students are taught by the teacher.",
+      "The students are being taught by the teacher.",
+      "The students were taught by the teacher.",
+      "The students have been taught by the teacher."
+    ],
+    "answerIndex": 1,
+    "id": "ecp-245"
+  },
+  {
+    "question": "The train arrived _____ the station.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "to"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-246"
+  },
+  {
+    "question": "Synonym of \"Obsolete\":",
+    "options": [
+      "Modern",
+      "Outdated",
+      "New",
+      "Current"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-247"
+  },
+  {
+    "question": "Antonym of \"Rapid\":",
+    "options": [
+      "Fast",
+      "Slow",
+      "Quick",
+      "Swift"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-248"
+  },
+  {
+    "question": "He is angry _____ me.",
+    "options": [
+      "on",
+      "with",
+      "at",
+      "for"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-249"
+  },
+  {
+    "question": "\"A blessing in disguise\" means:",
+    "options": [
+      "A hidden curse",
+      "Something good that seems bad at first",
+      "A visible blessing",
+      "A curse in disguise"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-250"
+  },
+  {
+    "question": "If I _____ you, I would accept the offer.",
+    "options": [
+      "am",
+      "was",
+      "were",
+      "will be"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-251"
+  },
+  {
+    "question": "45% of 400 is:",
+    "options": [
+      "160",
+      "180",
+      "200",
+      "220"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-252"
+  },
+  {
+    "question": "The average of 12, 18, 24, 30 is:",
+    "options": [
+      "18",
+      "21",
+      "24",
+      "27"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-253"
+  },
+  {
+    "question": "If a bus travels 180 km in 3 hours, its speed is:",
+    "options": [
+      "50 km/h",
+      "55 km/h",
+      "60 km/h",
+      "65 km/h"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-254"
+  },
+  {
+    "question": "Solve: 20 ÷ 4 + 6 × 2 = ?",
+    "options": [
+      "17",
+      "19",
+      "21",
+      "23"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-255"
+  },
+  {
+    "question": "The ratio of 7 to 21 is:",
+    "options": [
+      "1:2",
+      "1:3",
+      "1:4",
+      "1:5"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-256"
+  },
+  {
+    "question": "What is 35% of 800?",
+    "options": [
+      "250",
+      "280",
+      "300",
+      "320"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-257"
+  },
+  {
+    "question": "An item is bought for Rs. 600 and sold for Rs. 750. The profit percentage is:",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "35%"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-258"
+  },
+  {
+    "question": "If 4x + 8 = 24, then x = ?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-259"
+  },
+  {
+    "question": "The area of a triangle with base 10 cm and height 6 cm is:",
+    "options": [
+      "30 cm²",
+      "40 cm²",
+      "50 cm²",
+      "60 cm²"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-260"
+  },
+  {
+    "question": "3/7 of 70 is:",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-261"
+  },
+  {
+    "question": "The LCM of 12 and 15 is:",
+    "options": [
+      "30",
+      "45",
+      "60",
+      "75"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-262"
+  },
+  {
+    "question": "The HCF of 18 and 24 is:",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "12"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-263"
+  },
+  {
+    "question": "Convert 0.4 into a fraction:",
+    "options": [
+      "1/5",
+      "2/5",
+      "3/5",
+      "4/5"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-264"
+  },
+  {
+    "question": "The perimeter of a triangle with sides 5, 7, and 9 cm is:",
+    "options": [
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-265"
+  },
+  {
+    "question": "If 6 chairs cost Rs. 900, what is the cost of 10 chairs?",
+    "options": [
+      "Rs. 1200",
+      "Rs. 1400",
+      "Rs. 1500",
+      "Rs. 1800"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-266"
+  },
+  {
+    "question": "The largest bay in the world is:",
+    "options": [
+      "Bay of Bengal",
+      "Bay of Fundy",
+      "Hudson Bay",
+      "Bay of Biscay"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-267"
+  },
+  {
+    "question": "Who is the current Prime Minister of Pakistan?",
+    "options": [
+      "Imran Khan",
+      "Shehbaz Sharif",
+      "Nawaz Sharif",
+      "Yousaf Raza Gillani"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-268"
+  },
+  {
+    "question": "The smallest country in the world by area is:",
+    "options": [
+      "Monaco",
+      "Vatican City",
+      "Nauru",
+      "San Marino"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-269"
+  },
+  {
+    "question": "Which gas is commonly used to fill electric bulbs?",
+    "options": [
+      "Oxygen",
+      "Argon",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-270"
+  },
+  {
+    "question": "The currency of China is:",
+    "options": [
+      "Yuan",
+      "Won",
+      "Yen",
+      "Ringgit"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-271"
+  },
+  {
+    "question": "Which is the national sport of Pakistan?",
+    "options": [
+      "Cricket",
+      "Hockey",
+      "Squash",
+      "Football"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-272"
+  },
+  {
+    "question": "The largest city of Pakistan by population is:",
+    "options": [
+      "Lahore",
+      "Karachi",
+      "Islamabad",
+      "Faisalabad"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-273"
+  },
+  {
+    "question": "Who is credited with developing the practical steam engine?",
+    "options": [
+      "James Watt",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Alexander Graham Bell"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-274"
+  },
+  {
+    "question": "The headquarters of the International Monetary Fund (IMF) is in:",
+    "options": [
+      "New York",
+      "Geneva",
+      "Washington, D.C.",
+      "London"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-275"
+  },
+  {
+    "question": "Which river has the greatest discharge volume in the world?",
+    "options": [
+      "Nile",
+      "Amazon",
+      "Yangtze",
+      "Mississippi"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-276"
+  },
+  {
+    "question": "How many general seats are there in the Provincial Assembly of Sindh?",
+    "options": [
+      "130",
+      "140",
+      "150",
+      "168"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-277"
+  },
+  {
+    "question": "Who is sometimes referred to as the \"Iron Man of Pakistan\" in political references?",
+    "options": [
+      "Zulfikar Ali Bhutto",
+      "Nawaz Sharif",
+      "Imran Khan",
+      "General Ayub Khan"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-278"
+  },
+  {
+    "question": "Which shortcut key is used to undo an action?",
+    "options": [
+      "Ctrl + Z",
+      "Ctrl + Y",
+      "Ctrl + X",
+      "Ctrl + P"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-279"
+  },
+  {
+    "question": "In MS Word, which tab is primarily used to change the font?",
+    "options": [
+      "Home",
+      "Insert",
+      "References",
+      "Page Layout"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-280"
+  }
 ];
