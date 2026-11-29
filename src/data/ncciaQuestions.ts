@@ -2729,5 +2729,1105 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "4"
     ],
     "answerIndex": 1
+  },
+  {
+    "id": "nccia-301",
+    "question": "What is the capital of Pakistan?",
+    "options": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Peshawar"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-302",
+    "question": "Who is the founder of Pakistan?",
+    "options": [
+      "Allama Iqbal",
+      "Quaid-e-Azam Muhammad Ali Jinnah",
+      "Liaquat Ali Khan",
+      "Sir Syed Ahmad Khan"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-303",
+    "question": "What is the national animal of Pakistan?",
+    "options": [
+      "Lion",
+      "Markhor",
+      "Tiger",
+      "Elephant"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-304",
+    "question": "What is the national flower of Pakistan?",
+    "options": [
+      "Rose",
+      "Jasmine",
+      "Tulip",
+      "Sunflower"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-305",
+    "question": "What is the national language of Pakistan?",
+    "options": [
+      "English",
+      "Urdu",
+      "Punjabi",
+      "Sindhi"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-306",
+    "question": "What is the currency of Pakistan?",
+    "options": [
+      "Rupee",
+      "Dollar",
+      "Taka",
+      "Riyal"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-307",
+    "question": "Which is the largest ocean in the world?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-308",
+    "question": "Which is the smallest continent by land area?",
+    "options": [
+      "Europe",
+      "Australia",
+      "Antarctica",
+      "South America"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-309",
+    "question": "Which river is traditionally listed as the longest in the world?",
+    "options": [
+      "Amazon",
+      "Nile",
+      "Indus",
+      "Yangtze"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-310",
+    "question": "Which is the largest hot desert in the world?",
+    "options": [
+      "Sahara",
+      "Thar",
+      "Gobi",
+      "Arabian"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-311",
+    "question": "Which planet is known as the Red Planet?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Venus"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-312",
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Earth",
+      "Mars"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-313",
+    "question": "What is the chemical formula for water?",
+    "options": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-314",
+    "question": "What is the chemical symbol for gold?",
+    "options": [
+      "Au",
+      "Ag",
+      "Fe",
+      "Cu"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-315",
+    "question": "Which is the hardest naturally occurring substance?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Diamond",
+      "Silver"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-316",
+    "question": "What is the largest mammal in the world?",
+    "options": [
+      "Elephant",
+      "Blue whale",
+      "Giraffe",
+      "Hippopotamus"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-317",
+    "question": "What is the boiling point of water at sea level under standard atmospheric pressure?",
+    "options": [
+      "90°C",
+      "100°C",
+      "110°C",
+      "120°C"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-318",
+    "question": "Which gas is most abundant in Earth's atmosphere?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-319",
+    "question": "Who is commonly credited with inventing the practical telephone?",
+    "options": [
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Nikola Tesla",
+      "Guglielmo Marconi"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-320",
+    "question": "What is the capital of France?",
+    "options": [
+      "London",
+      "Paris",
+      "Berlin",
+      "Rome"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-321",
+    "question": "What is the currency of Japan?",
+    "options": [
+      "Yuan",
+      "Yen",
+      "Won",
+      "Ringgit"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-322",
+    "question": "Which country is known as the Land of the Rising Sun?",
+    "options": [
+      "China",
+      "Japan",
+      "South Korea",
+      "Thailand"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-323",
+    "question": "Which is the largest country in the world by area?",
+    "options": [
+      "China",
+      "USA",
+      "Russia",
+      "Canada"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-324",
+    "question": "Which is the highest mountain in the world above sea level?",
+    "options": [
+      "K2",
+      "Mount Everest",
+      "Nanga Parbat",
+      "Kangchenjunga"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-325",
+    "question": "Who wrote the national anthem of Pakistan?",
+    "options": [
+      "Allama Iqbal",
+      "Hafeez Jalandhari",
+      "Faiz Ahmed Faiz",
+      "Ahmad Faraz"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-326",
+    "question": "Who is known as the Father of the Nation in Pakistan?",
+    "options": [
+      "Allama Iqbal",
+      "Quaid-e-Azam",
+      "Liaquat Ali Khan",
+      "Sir Syed"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-327",
+    "question": "What is the national bird of Pakistan?",
+    "options": [
+      "Eagle",
+      "Chukar partridge",
+      "Parrot",
+      "Peacock"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-328",
+    "question": "What is the national tree of Pakistan?",
+    "options": [
+      "Neem",
+      "Deodar",
+      "Banyan",
+      "Peepal"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-329",
+    "question": "What is the capital of Saudi Arabia?",
+    "options": [
+      "Jeddah",
+      "Riyadh",
+      "Mecca",
+      "Medina"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-330",
+    "question": "What is the capital of China?",
+    "options": [
+      "Shanghai",
+      "Beijing",
+      "Hong Kong",
+      "Guangzhou"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-331",
+    "question": "Which is the largest continent by area?",
+    "options": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-332",
+    "question": "What is the approximate speed of light in a vacuum?",
+    "options": [
+      "3 × 10^8 m/s",
+      "3 × 10^6 m/s",
+      "3 × 10^10 m/s",
+      "3 × 10^5 m/s"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-333",
+    "question": "What is the chemical symbol for sodium?",
+    "options": [
+      "Na",
+      "S",
+      "So",
+      "N"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-334",
+    "question": "Which is the smallest prime number?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-335",
+    "question": "What is the capital of Turkey?",
+    "options": [
+      "Istanbul",
+      "Ankara",
+      "Izmir",
+      "Bursa"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-336",
+    "question": "Which country gifted the Statue of Liberty to the USA?",
+    "options": [
+      "UK",
+      "France",
+      "Germany",
+      "Italy"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-337",
+    "question": "What is the largest island in the world, excluding continental landmasses?",
+    "options": [
+      "Greenland",
+      "Madagascar",
+      "Borneo",
+      "Sumatra"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-338",
+    "question": "Which continent contains the coldest place on Earth?",
+    "options": [
+      "Arctic",
+      "Antarctica",
+      "Asia",
+      "North America"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-339",
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-340",
+    "question": "Which is the largest bay in the world?",
+    "options": [
+      "Bay of Bengal",
+      "Hudson Bay",
+      "Bay of Biscay",
+      "Gulf of Mexico"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-341",
+    "question": "Who discovered penicillin?",
+    "options": [
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Robert Koch",
+      "Edward Jenner"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-342",
+    "question": "What is the chemical symbol for iron?",
+    "options": [
+      "Fe",
+      "Ir",
+      "In",
+      "F"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-343",
+    "question": "Which is the largest planet in the solar system?",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Neptune",
+      "Uranus"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-344",
+    "question": "What is the national sport of Pakistan?",
+    "options": [
+      "Cricket",
+      "Hockey",
+      "Football",
+      "Squash"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-345",
+    "question": "In which year did Pakistan gain independence?",
+    "options": [
+      "1945",
+      "1946",
+      "1947",
+      "1948"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-346",
+    "question": "What is the capital of Germany?",
+    "options": [
+      "Munich",
+      "Berlin",
+      "Hamburg",
+      "Frankfurt"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-347",
+    "question": "Which is the deepest ocean?",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Pacific",
+      "Arctic"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-348",
+    "question": "What is the chemical symbol for silver?",
+    "options": [
+      "Ag",
+      "Au",
+      "Si",
+      "Sr"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-349",
+    "question": "Who was the first Prime Minister of Pakistan?",
+    "options": [
+      "Liaquat Ali Khan",
+      "Khawaja Nazimuddin",
+      "Muhammad Ali Bogra",
+      "Chaudhry Muhammad Ali"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-350",
+    "question": "Which is the largest lake in the world by surface area?",
+    "options": [
+      "Lake Superior",
+      "Caspian Sea",
+      "Lake Victoria",
+      "Lake Baikal"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-351",
+    "question": "Choose the synonym of “abundant”.",
+    "options": [
+      "Scarce",
+      "Plentiful",
+      "Rare",
+      "Limited"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-352",
+    "question": "Choose the synonym of “brave”.",
+    "options": [
+      "Cowardly",
+      "Courageous",
+      "Weak",
+      "Timid"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-353",
+    "question": "Choose the antonym of “ancient”.",
+    "options": [
+      "Old",
+      "Modern",
+      "Antique",
+      "Past"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-354",
+    "question": "Choose the antonym of “happy”.",
+    "options": [
+      "Joyful",
+      "Sad",
+      "Glad",
+      "Cheerful"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-355",
+    "question": "Complete the sentence: “She ___ to school every day.”",
+    "options": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-356",
+    "question": "Complete the sentence: “They ___ playing cricket since morning.”",
+    "options": [
+      "is",
+      "are",
+      "have been",
+      "was"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-357",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "He don't like tea.",
+      "He doesn't like tea.",
+      "He not like tea.",
+      "He no like tea."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-358",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "She is more taller than me.",
+      "She is taller than me.",
+      "She is tallest than me.",
+      "She is more tall than me."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-359",
+    "question": "Which phrasal verb means “to quit”?",
+    "options": [
+      "Give in",
+      "Give up",
+      "Give away",
+      "Give back"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-360",
+    "question": "Which idiom means “to start a task or make a start”?",
+    "options": [
+      "Get going",
+      "Get up",
+      "Get out",
+      "Get over"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-361",
+    "question": "Which option gives a profession followed by a common workplace, like “Doctor : Hospital”?",
+    "options": [
+      "Teacher : School",
+      "Pilot : Airplane",
+      "Book : Library",
+      "Chef : Recipe"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-362",
+    "question": "Choose the pair with a similar relationship to “Pen : Write”.",
+    "options": [
+      "Knife : Cut",
+      "Book : Read",
+      "Chair : Sit",
+      "Table : Eat"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-363",
+    "question": "Choose the correct spelling.",
+    "options": [
+      "Recieve",
+      "Receive",
+      "Receeve",
+      "Receve"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-364",
+    "question": "Choose the correct spelling.",
+    "options": [
+      "Occasion",
+      "Ocasion",
+      "Occassion",
+      "Ocation"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-365",
+    "question": "What is a synonym of “comprehension”?",
+    "options": [
+      "Understanding",
+      "Writing",
+      "Reading",
+      "Speaking"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-366",
+    "question": "What is a synonym of “rapid”?",
+    "options": [
+      "Slow",
+      "Fast",
+      "Steady",
+      "Late"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-367",
+    "question": "What is the antonym of “difficult”?",
+    "options": [
+      "Hard",
+      "Easy",
+      "Tough",
+      "Complex"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-368",
+    "question": "What is the antonym of “generous”?",
+    "options": [
+      "Kind",
+      "Miserly",
+      "Giving",
+      "Helpful"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-369",
+    "question": "Complete the sentence: “If I ___ rich, I would travel the world.”",
+    "options": [
+      "am",
+      "was",
+      "were",
+      "be"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-370",
+    "question": "Complete the sentence: “He has been living here ___ 2010.”",
+    "options": [
+      "for",
+      "since",
+      "from",
+      "at"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-371",
+    "question": "Choose the correct passive voice of “She writes a letter.”",
+    "options": [
+      "A letter is written by her.",
+      "A letter was written by her.",
+      "A letter has written by her.",
+      "A letter is being written by her."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-372",
+    "question": "Choose the correct article: “He is ___ honest man.”",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-373",
+    "question": "Choose the correct preposition: “She is good ___ mathematics.”",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "for"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-374",
+    "question": "Choose the correct preposition: “He died ___ malaria.”",
+    "options": [
+      "of",
+      "from",
+      "by",
+      "with"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-375",
+    "question": "What does the idiom “Once in a blue moon” mean?",
+    "options": [
+      "Very often",
+      "Very rarely",
+      "Never",
+      "Always"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-376",
+    "question": "What does the idiom “Break the ice” mean?",
+    "options": [
+      "To start a conversation",
+      "To break something",
+      "To end a conversation",
+      "To make ice"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-377",
+    "question": "Choose the synonym of “obsolete”.",
+    "options": [
+      "Modern",
+      "Outdated",
+      "New",
+      "Fresh"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-378",
+    "question": "Choose the antonym of “expand”.",
+    "options": [
+      "Grow",
+      "Contract",
+      "Increase",
+      "Enlarge"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-379",
+    "question": "Complete the sentence: “Neither of the boys ___ present.”",
+    "options": [
+      "were",
+      "was",
+      "are",
+      "have"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-380",
+    "question": "Complete the sentence: “Each of the students ___ a book.”",
+    "options": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-381",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "I have visited Paris last year.",
+      "I visited Paris last year.",
+      "I had visited Paris last year.",
+      "I visit Paris last year."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-382",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "She suggested me to go.",
+      "She suggested that I should go.",
+      "She suggested me go.",
+      "She suggested I go."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-383",
+    "question": "What is a synonym of “vivid”?",
+    "options": [
+      "Dull",
+      "Bright",
+      "Dark",
+      "Faint"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-384",
+    "question": "What is the antonym of “optimistic”?",
+    "options": [
+      "Hopeful",
+      "Pessimistic",
+      "Positive",
+      "Confident"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-385",
+    "question": "Choose the correct word: “The ___ of the story is that honesty matters.”",
+    "options": [
+      "moral",
+      "morale",
+      "morral",
+      "morral"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-386",
+    "question": "Choose the correct word: “The team’s ___ remained high after the victory.”",
+    "options": [
+      "moral",
+      "morale",
+      "morral",
+      "morral"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-387",
+    "question": "What does “Text Completion” generally require?",
+    "options": [
+      "Filling in the blanks",
+      "Writing an essay",
+      "Reading aloud",
+      "Translating"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-388",
+    "question": "What does “Sentence Equivalence” test?",
+    "options": [
+      "Selecting two choices that produce sentences with similar meanings",
+      "Finding antonyms",
+      "Writing sentences",
+      "Translating sentences"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-389",
+    "question": "Choose the synonym of “meticulous”.",
+    "options": [
+      "Careless",
+      "Careful",
+      "Hasty",
+      "Rough"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-390",
+    "question": "Choose the antonym of “transparent”.",
+    "options": [
+      "Clear",
+      "Opaque",
+      "Visible",
+      "Bright"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-391",
+    "question": "Complete the sentence: “Hardly had I reached the station ___ the train left.”",
+    "options": [
+      "than",
+      "when",
+      "then",
+      "that"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-392",
+    "question": "Complete the sentence: “No sooner had he arrived ___ he was asked to leave.”",
+    "options": [
+      "than",
+      "when",
+      "then",
+      "that"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-393",
+    "question": "What does the idiom “To let the cat out of the bag” mean?",
+    "options": [
+      "To reveal a secret",
+      "To free a cat",
+      "To hide something",
+      "To buy a cat"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-394",
+    "question": "What does the idiom “A blessing in disguise” mean?",
+    "options": [
+      "A hidden benefit",
+      "A curse",
+      "A disguise",
+      "A blessing"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-395",
+    "question": "Choose the synonym of “diligent”.",
+    "options": [
+      "Lazy",
+      "Hardworking",
+      "Idle",
+      "Slow"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-396",
+    "question": "What is the antonym of “scarce”?",
+    "options": [
+      "Rare",
+      "Abundant",
+      "Limited",
+      "Few"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-397",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "The news are good.",
+      "The news is good.",
+      "The news were good.",
+      "The news have good."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-398",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "Mathematics are my favorite subject.",
+      "Mathematics is my favorite subject.",
+      "Mathematics were my favorite subject.",
+      "Mathematics have my favorite subject."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-399",
+    "question": "Choose the synonym of “candid”.",
+    "options": [
+      "Honest",
+      "Dishonest",
+      "Secretive",
+      "Shy"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-400",
+    "question": "What is the antonym of “benevolent”?",
+    "options": [
+      "Kind",
+      "Malevolent",
+      "Generous",
+      "Helpful"
+    ],
+    "answerIndex": 1
   }
 ];
