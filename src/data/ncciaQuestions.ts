@@ -4929,5 +4929,335 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "be"
     ],
     "answerIndex": 2
+  },
+  {
+    "id": "nccia-501",
+    "question": "In which cave did Prophet Muhammad (PBUH) receive the first revelation?",
+    "options": [
+      "Cave of Thawr",
+      "Cave of Hira",
+      "Cave of Uhud",
+      "Cave of Safa"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-502",
+    "question": "Which were the first verses revealed to Prophet Muhammad (PBUH)?",
+    "options": [
+      "The opening verses of Surah Al-Alaq",
+      "The opening verses of Surah Al-Fatiha",
+      "The last verses of Surah Al-Baqarah",
+      "Surah Al-Ikhlas"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-503",
+    "question": "In which year did the Hijrah from Makkah to Madinah take place?",
+    "options": [
+      "610 CE",
+      "622 CE",
+      "630 CE",
+      "632 CE"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-504",
+    "question": "Who was the first wife of Prophet Muhammad (PBUH)?",
+    "options": [
+      "Hazrat Ayesha (RA)",
+      "Hazrat Hafsa (RA)",
+      "Hazrat Khadijah (RA)",
+      "Hazrat Zainab (RA)"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-505",
+    "question": "Who was the first person to embrace Islam among women?",
+    "options": [
+      "Hazrat Fatimah (RA)",
+      "Hazrat Khadijah (RA)",
+      "Hazrat Ayesha (RA)",
+      "Hazrat Umm Salamah (RA)"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-506",
+    "question": "Who was the first Mu'adhin (caller to prayer) in Islam?",
+    "options": [
+      "Hazrat Bilal ibn Rabah (RA)",
+      "Hazrat Salman al-Farsi (RA)",
+      "Hazrat Abu Hurairah (RA)",
+      "Hazrat Zaid ibn Harithah (RA)"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-507",
+    "question": "How many Juz (parts) are there in the Quran?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "40"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-508",
+    "question": "How many prophets are mentioned by name in the Quran?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "40"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-509",
+    "question": "Which Surah does not begin with Bismillah?",
+    "options": [
+      "Surah Al-Anfal",
+      "Surah At-Tawbah",
+      "Surah Yunus",
+      "Surah Hud"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-510",
+    "question": "Which Surah contains Bismillah twice?",
+    "options": [
+      "Surah An-Naml",
+      "Surah Al-Kahf",
+      "Surah Maryam",
+      "Surah Al-Mulk"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-511",
+    "question": "Which is the shortest Surah in the Quran by number of verses?",
+    "options": [
+      "Surah Al-Kawthar",
+      "Surah Al-Asr",
+      "Surah Al-Ikhlas",
+      "Surah Al-Falaq"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-512",
+    "question": "Which verse is widely known as Ayat al-Kursi?",
+    "options": [
+      "Surah Al-Baqarah, verse 255",
+      "Surah Al-Fatiha, verse 1",
+      "Surah Al-Ikhlas, verse 2",
+      "Surah An-Nas, verse 6"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-513",
+    "question": "In which Islamic year was fasting in Ramadan made obligatory?",
+    "options": [
+      "1 AH",
+      "2 AH",
+      "5 AH",
+      "8 AH"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-514",
+    "question": "In which Islamic month is Eid al-Fitr celebrated?",
+    "options": [
+      "Ramadan",
+      "Shawwal",
+      "Dhul Hijjah",
+      "Muharram"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-515",
+    "question": "On which date of Dhul Hijjah is Eid al-Adha celebrated?",
+    "options": [
+      "1st",
+      "8th",
+      "9th",
+      "10th"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "nccia-516",
+    "question": "What is the name of the special congregational prayer held on Friday?",
+    "options": [
+      "Salat al-Istisqa",
+      "Salat al-Janazah",
+      "Salat al-Jumu'ah",
+      "Salat al-Tarawih"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-517",
+    "question": "What is the ritual walk between Safa and Marwah during Hajj or Umrah called?",
+    "options": [
+      "Tawaf",
+      "Sa'i",
+      "Wuquf",
+      "Rami"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-518",
+    "question": "How many circuits are performed during Tawaf around the Kaaba?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-519",
+    "question": "At which plain do pilgrims perform the central standing rite of Hajj on the 9th of Dhul Hijjah?",
+    "options": [
+      "Mina",
+      "Muzdalifah",
+      "Arafat",
+      "Safa"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-520",
+    "question": "What is the name of the well associated with Prophet Ismail (AS) near the Kaaba?",
+    "options": [
+      "Zamzam",
+      "Salsabil",
+      "Kawthar",
+      "Tasnim"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-521",
+    "question": "Which battle was the first major battle fought by the Muslims?",
+    "options": [
+      "Battle of Uhud",
+      "Battle of Badr",
+      "Battle of Khandaq",
+      "Battle of Hunayn"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-522",
+    "question": "In which Islamic year did the Battle of Uhud take place?",
+    "options": [
+      "2 AH",
+      "3 AH",
+      "5 AH",
+      "8 AH"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-523",
+    "question": "What was the treaty signed between the Muslims and Quraysh in 6 AH called?",
+    "options": [
+      "Treaty of Hudaybiyyah",
+      "Treaty of Aqabah",
+      "Treaty of Taif",
+      "Treaty of Madinah"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-524",
+    "question": "In which Islamic year did the Conquest of Makkah take place?",
+    "options": [
+      "5 AH",
+      "6 AH",
+      "8 AH",
+      "10 AH"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-525",
+    "question": "Which companion accompanied Prophet Muhammad (PBUH) during the migration to Madinah?",
+    "options": [
+      "Hazrat Umar (RA)",
+      "Hazrat Abu Bakr (RA)",
+      "Hazrat Ali (RA)",
+      "Hazrat Uthman (RA)"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-526",
+    "question": "What is the term for the prescribed purification before Salah using water?",
+    "options": [
+      "Tayammum",
+      "Wudu",
+      "Ihram",
+      "Sa'i"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-527",
+    "question": "What is Tayammum?",
+    "options": [
+      "A dry purification using clean earth or dust when its conditions apply",
+      "A type of fasting",
+      "A pilgrimage ritual",
+      "A charity payment"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-528",
+    "question": "What is the obligatory charity given by eligible Muslims called?",
+    "options": [
+      "Sadaqah al-Fitr",
+      "Zakat",
+      "Fidyah",
+      "Kaffarah"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-529",
+    "question": "What is the name of the sermon delivered before the Friday congregational prayer?",
+    "options": [
+      "Khutbah",
+      "Adhan",
+      "Iqamah",
+      "Tasbih"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-530",
+    "question": "Which angel is traditionally associated with blowing the trumpet on the Day of Judgment?",
+    "options": [
+      "Jibrail (AS)",
+      "Mikail (AS)",
+      "Israfil (AS)",
+      "Malik (AS)"
+    ],
+    "answerIndex": 2
   }
 ];
