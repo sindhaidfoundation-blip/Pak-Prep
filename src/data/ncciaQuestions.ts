@@ -5259,5 +5259,247 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "Malik (AS)"
     ],
     "answerIndex": 2
+  },
+  {
+    "id": "nccia-531",
+    "question": "Which Microsoft Word feature checks spelling and grammar in a document?",
+    "options": [
+      "Mail Merge",
+      "Editor",
+      "WordArt",
+      "Track Changes"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-532",
+    "question": "Which keyboard shortcut is commonly used to save a document in MS Word?",
+    "options": [
+      "Ctrl + P",
+      "Ctrl + S",
+      "Ctrl + X",
+      "Ctrl + N"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-533",
+    "question": "Which MS Word feature is used to create personalized letters for many recipients?",
+    "options": [
+      "Mail Merge",
+      "AutoCorrect",
+      "Find and Replace",
+      "WordArt"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-534",
+    "question": "What is the default file extension for a modern Microsoft Word document?",
+    "options": [
+      ".xlsx",
+      ".pptx",
+      ".docx",
+      ".accdb"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-535",
+    "question": "Which tab in MS Word contains options for page margins and orientation?",
+    "options": [
+      "Home",
+      "Layout",
+      "Review",
+      "View"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-536",
+    "question": "Which keyboard shortcut makes selected text bold in MS Office applications?",
+    "options": [
+      "Ctrl + B",
+      "Ctrl + I",
+      "Ctrl + U",
+      "Ctrl + L"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-537",
+    "question": "In MS Excel, a formula usually begins with which symbol?",
+    "options": [
+      "#",
+      "@",
+      "=",
+      "&"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-538",
+    "question": "What is the intersection of a row and a column in an Excel worksheet called?",
+    "options": [
+      "Workbook",
+      "Cell",
+      "Range",
+      "Sheet"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-539",
+    "question": "Which Excel function adds a range of numbers?",
+    "options": [
+      "COUNT",
+      "AVERAGE",
+      "SUM",
+      "MAX"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-540",
+    "question": "Which Excel function calculates the arithmetic mean?",
+    "options": [
+      "MIN",
+      "AVERAGE",
+      "SUM",
+      "IF"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-541",
+    "question": "Which symbol is used in an Excel cell reference to make a row or column absolute?",
+    "options": [
+      "%",
+      "$",
+      "&",
+      "!"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-542",
+    "question": "What is the file extension of a modern Microsoft Excel workbook?",
+    "options": [
+      ".docx",
+      ".pptx",
+      ".xlsx",
+      ".txt"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-543",
+    "question": "Which Excel feature arranges data in ascending or descending order?",
+    "options": [
+      "Filter",
+      "Sort",
+      "Freeze Panes",
+      "Wrap Text"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-544",
+    "question": "Which chart is commonly used to show parts of a whole in Excel?",
+    "options": [
+      "Pie chart",
+      "Scatter chart",
+      "Line chart",
+      "Stock chart"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-545",
+    "question": "In Microsoft PowerPoint, what is a single page of a presentation called?",
+    "options": [
+      "Worksheet",
+      "Slide",
+      "Document",
+      "Record"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-546",
+    "question": "Which PowerPoint view displays thumbnails of all slides for easy rearrangement?",
+    "options": [
+      "Slide Sorter",
+      "Reading View",
+      "Notes Page",
+      "Outline View"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-547",
+    "question": "Which key starts a PowerPoint slide show from the beginning?",
+    "options": [
+      "F1",
+      "F5",
+      "F7",
+      "F12"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-548",
+    "question": "What is the default file extension for a modern PowerPoint presentation?",
+    "options": [
+      ".pptx",
+      ".docx",
+      ".xlsx",
+      ".pub"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-549",
+    "question": "Which PowerPoint feature controls the visual effect when moving from one slide to another?",
+    "options": [
+      "Animation",
+      "Transition",
+      "Theme",
+      "Layout"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-550",
+    "question": "Which Microsoft Office application is primarily used to manage relational databases?",
+    "options": [
+      "Microsoft Word",
+      "Microsoft Excel",
+      "Microsoft Access",
+      "Microsoft PowerPoint"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-551",
+    "question": "Which Microsoft Outlook feature is used to organize scheduled meetings and appointments?",
+    "options": [
+      "Calendar",
+      "Inbox",
+      "Drafts",
+      "Contacts"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-552",
+    "question": "Which keyboard shortcut is commonly used to copy selected text or an object in MS Office?",
+    "options": [
+      "Ctrl + V",
+      "Ctrl + Z",
+      "Ctrl + C",
+      "Ctrl + A"
+    ],
+    "answerIndex": 2
   }
 ];
