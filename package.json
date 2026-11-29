@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "validate": "npm run validate:papers && npm run validate:mcqs",
     "validate:papers": "node scripts/validate-papers.mjs",
-    "validate:mcqs": "node scripts/validate-mcqs.mjs"
+    "validate:mcqs": "node scripts/validate-mcqs.mjs",
+    "build:apk": "npx --yes eas-cli@latest build --platform android --profile preview"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
