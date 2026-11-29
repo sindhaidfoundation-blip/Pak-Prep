@@ -2201,8 +2201,7 @@ export const ecpQuestions: EcpQuestion[] = [
       "Chinkara"
     ],
     "answerIndex": 0
-  }
-,
+  },
   {
     "question": "Synonym of \"Candid\":",
     "options": [
@@ -2631,8 +2630,7 @@ export const ecpQuestions: EcpQuestion[] = [
     ],
     "answerIndex": 0,
     "id": "ecp-239"
-  }
-,
+  },
   {
     "question": "Synonym of \"Futile\":",
     "options": [
@@ -2678,9 +2676,9 @@ export const ecpQuestions: EcpQuestion[] = [
     "id": "ecp-243"
   },
   {
-    "question": "A speech made without preparation is called:",
+    "question": "A speech delivered without prior preparation is called an _____ speech.",
     "options": [
-      "Prepared speech",
+      "Prepared",
       "Extempore",
       "Debate",
       "Lecture"
@@ -2737,7 +2735,7 @@ export const ecpQuestions: EcpQuestion[] = [
     "options": [
       "on",
       "with",
-      "at",
+      "by",
       "for"
     ],
     "answerIndex": 1,
@@ -3052,12 +3050,12 @@ export const ecpQuestions: EcpQuestion[] = [
     "id": "ecp-277"
   },
   {
-    "question": "Who is sometimes referred to as the \"Iron Man of Pakistan\" in political references?",
+    "question": "Which title is commonly associated with Muhammad Ali Jinnah?",
     "options": [
-      "Zulfikar Ali Bhutto",
-      "Nawaz Sharif",
-      "Imran Khan",
-      "General Ayub Khan"
+      "Quaid-e-Azam",
+      "Sher-e-Bengal",
+      "Madar-e-Millat",
+      "Poet of the East"
     ],
     "answerIndex": 0,
     "id": "ecp-278"
