@@ -2,8 +2,8 @@ import { ExpoConfig, ConfigContext } from 'expo/config';
 
 export default ({config}:ConfigContext):ExpoConfig=>({
  ...config,
- name:config.name??'Pak-Prep',
- slug:config.slug??'pak-prep',
+ name:config.name??'The Tuition Centre',
+ slug:config.slug??'the-tuition-centre',
  extra:{
   ...config.extra,
   eas:{
