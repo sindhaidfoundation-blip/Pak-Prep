@@ -2202,4 +2202,434 @@ export const ecpQuestions: EcpQuestion[] = [
     ],
     "answerIndex": 0
   }
+,
+  {
+    "question": "Synonym of \"Candid\":",
+    "options": [
+      "Secretive",
+      "Honest",
+      "Rude",
+      "Shy"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-201"
+  },
+  {
+    "question": "Antonym of \"Optimist\":",
+    "options": [
+      "Hopeful",
+      "Pessimist",
+      "Realist",
+      "Idealist"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-202"
+  },
+  {
+    "question": "He is married _____ my sister.",
+    "options": [
+      "with",
+      "to",
+      "at",
+      "for"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-203"
+  },
+  {
+    "question": "The plural of \"Criterion\" is:",
+    "options": [
+      "Criterions",
+      "Criteria",
+      "Criterias",
+      "Criterium"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-204"
+  },
+  {
+    "question": "A person who cannot read or write is:",
+    "options": [
+      "Literate",
+      "Illiterate",
+      "Ignorant",
+      "Educated"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-205"
+  },
+  {
+    "question": "Passive voice of \"They have completed the project\":",
+    "options": [
+      "The project has completed by them.",
+      "The project has been completed by them.",
+      "The project was completed by them.",
+      "The project is completed by them."
+    ],
+    "answerIndex": 1,
+    "id": "ecp-206"
+  },
+  {
+    "question": "I will call you _____ I reach home.",
+    "options": [
+      "while",
+      "when",
+      "during",
+      "until"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-207"
+  },
+  {
+    "question": "Synonym of \"Fragile\":",
+    "options": [
+      "Strong",
+      "Delicate",
+      "Sturdy",
+      "Tough"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-208"
+  },
+  {
+    "question": "Antonym of \"Expand\":",
+    "options": [
+      "Grow",
+      "Contract",
+      "Increase",
+      "Enlarge"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-209"
+  },
+  {
+    "question": "She is good _____ singing.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "for"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-210"
+  },
+  {
+    "question": "\"To break the ice\" means:",
+    "options": [
+      "To break something frozen",
+      "To start a conversation",
+      "To end a friendship",
+      "To feel cold"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-211"
+  },
+  {
+    "question": "If she _____ harder, she would have passed.",
+    "options": [
+      "studies",
+      "studied",
+      "had studied",
+      "study"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-212"
+  },
+  {
+    "question": "40% of 250 is:",
+    "options": [
+      "80",
+      "100",
+      "120",
+      "150"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-213"
+  },
+  {
+    "question": "The average of 15, 25, 35, 45 is:",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "40"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-214"
+  },
+  {
+    "question": "If a cyclist travels 24 km in 3 hours, his speed is:",
+    "options": [
+      "6 km/h",
+      "8 km/h",
+      "10 km/h",
+      "12 km/h"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-215"
+  },
+  {
+    "question": "Solve: 18 ÷ 2 + 4 × 3 = ?",
+    "options": [
+      "21",
+      "24",
+      "30",
+      "33"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-216"
+  },
+  {
+    "question": "The ratio of 5 to 15 is:",
+    "options": [
+      "1:2",
+      "1:3",
+      "1:4",
+      "1:5"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-217"
+  },
+  {
+    "question": "What is 30% of 600?",
+    "options": [
+      "150",
+      "180",
+      "200",
+      "210"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-218"
+  },
+  {
+    "question": "An item is bought for Rs. 400 and sold for Rs. 500. The profit percentage is:",
+    "options": [
+      "15%",
+      "20%",
+      "25%",
+      "30%"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-219"
+  },
+  {
+    "question": "If 3x - 7 = 11, then x = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-220"
+  },
+  {
+    "question": "The area of a square with side 9 cm is:",
+    "options": [
+      "18 cm²",
+      "36 cm²",
+      "81 cm²",
+      "90 cm²"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-221"
+  },
+  {
+    "question": "5/8 of 64 is:",
+    "options": [
+      "30",
+      "35",
+      "40",
+      "45"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-222"
+  },
+  {
+    "question": "The LCM of 9 and 12 is:",
+    "options": [
+      "24",
+      "36",
+      "48",
+      "72"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-223"
+  },
+  {
+    "question": "The HCF of 24 and 36 is:",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "18"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-224"
+  },
+  {
+    "question": "Convert 0.125 into a fraction:",
+    "options": [
+      "1/2",
+      "1/4",
+      "1/8",
+      "1/16"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-225"
+  },
+  {
+    "question": "The perimeter of a rectangle with length 12 and width 7 is:",
+    "options": [
+      "19",
+      "38",
+      "42",
+      "84"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-226"
+  },
+  {
+    "question": "If 8 books cost Rs. 400, what is the cost of 3 books?",
+    "options": [
+      "Rs. 120",
+      "Rs. 150",
+      "Rs. 180",
+      "Rs. 200"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-227"
+  },
+  {
+    "question": "The smallest ocean in the world is:",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Arctic",
+      "Pacific"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-228"
+  },
+  {
+    "question": "The largest continent by area is:",
+    "options": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-229"
+  },
+  {
+    "question": "Which gas is used in fire extinguishers?",
+    "options": [
+      "Oxygen",
+      "Carbon Dioxide",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-230"
+  },
+  {
+    "question": "The currency of Japan is:",
+    "options": [
+      "Yuan",
+      "Won",
+      "Yen",
+      "Ringgit"
+    ],
+    "answerIndex": 2,
+    "id": "ecp-231"
+  },
+  {
+    "question": "Which is the national bird of Pakistan?",
+    "options": [
+      "Eagle",
+      "Chukar",
+      "Parrot",
+      "Sparrow"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-232"
+  },
+  {
+    "question": "The highest mountain pass in Pakistan is:",
+    "options": [
+      "Khyber Pass",
+      "Khunjerab Pass",
+      "Bolan Pass",
+      "Gomal Pass"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-233"
+  },
+  {
+    "question": "Who invented the aeroplane?",
+    "options": [
+      "Wright Brothers",
+      "Henry Ford",
+      "James Watt",
+      "Rudolf Diesel"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-234"
+  },
+  {
+    "question": "The headquarters of WHO is in:",
+    "options": [
+      "New York",
+      "Geneva",
+      "Paris",
+      "London"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-235"
+  },
+  {
+    "question": "Which is the largest island in the world?",
+    "options": [
+      "Greenland",
+      "Madagascar",
+      "Borneo",
+      "Sri Lanka"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-236"
+  },
+  {
+    "question": "The number of seats in the Senate of Pakistan is:",
+    "options": [
+      "96",
+      "100",
+      "104",
+      "108"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-237"
+  },
+  {
+    "question": "The highest waterfall in the world is:",
+    "options": [
+      "Niagara Falls",
+      "Angel Falls",
+      "Victoria Falls",
+      "Iguazu Falls"
+    ],
+    "answerIndex": 1,
+    "id": "ecp-238"
+  },
+  {
+    "question": "Who is known as the \"Poet of the East\"?",
+    "options": [
+      "Allama Iqbal",
+      "Mirza Ghalib",
+      "Faiz Ahmed Faiz",
+      "Ahmad Faraz"
+    ],
+    "answerIndex": 0,
+    "id": "ecp-239"
+  }
 ];
