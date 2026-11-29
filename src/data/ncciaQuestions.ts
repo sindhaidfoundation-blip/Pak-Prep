@@ -2201,5 +2201,533 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "4"
     ],
     "answerIndex": 1
+  },
+  {
+    "id": "nccia-201",
+    "question": "What does DBMS stand for?",
+    "options": [
+      "Data Base Management System",
+      "Database Management System",
+      "Digital Base Management System",
+      "Data Block Management System"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-202",
+    "question": "Which SQL command is used to delete records from a table?",
+    "options": [
+      "REMOVE",
+      "DELETE",
+      "DROP",
+      "ERASE"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-203",
+    "question": "What is the main feature of a primary key?",
+    "options": [
+      "It allows duplicate values",
+      "It uniquely identifies each record",
+      "It is always numeric",
+      "It is used for encryption"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-256",
+    "question": "What does DC stand for in electrical engineering?",
+    "options": [
+      "Direct Current",
+      "Digital Current",
+      "Data Current",
+      "Dual Current"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-257",
+    "question": "What does AC stand for in electrical engineering?",
+    "options": [
+      "Alternating Current",
+      "Analog Current",
+      "Active Current",
+      "Access Current"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-258",
+    "question": "What is the main function of a resistor in a circuit?",
+    "options": [
+      "To limit current",
+      "To increase voltage",
+      "To store current",
+      "To amplify signals"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-259",
+    "question": "What does a capacitor store?",
+    "options": [
+      "Electric charge",
+      "Current",
+      "Resistance",
+      "Power"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-260",
+    "question": "What form of energy does an inductor store?",
+    "options": [
+      "Energy in a magnetic field",
+      "Electric charge",
+      "Voltage",
+      "Resistance"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-261",
+    "question": "What does a transformer do?",
+    "options": [
+      "Steps AC voltage up or down",
+      "Stores current",
+      "Amplifies signals",
+      "Encrypts data"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-262",
+    "question": "How does data travel through a fiber-optic cable?",
+    "options": [
+      "As pulses of light",
+      "Through electric current",
+      "Through radio waves",
+      "Through a magnetic field"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-263",
+    "question": "What are the main components of a coaxial cable?",
+    "options": [
+      "A central conductor, an insulating layer, and an outer conductive shield",
+      "Only a fiber-optic strand",
+      "Only an uninsulated copper wire",
+      "Wireless components"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-264",
+    "question": "Why are wires twisted together in a twisted-pair cable?",
+    "options": [
+      "To reduce electromagnetic interference and crosstalk",
+      "To increase speed in every situation",
+      "To reduce the cable's length",
+      "To increase the cable's size"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-265",
+    "question": "What is the main purpose of switching in a computer network?",
+    "options": [
+      "To forward data within a network to the intended device",
+      "To encrypt all data",
+      "To compress data",
+      "To store data"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-266",
+    "question": "What is the national flower of Pakistan?",
+    "options": [
+      "Rose",
+      "Jasmine",
+      "Tulip",
+      "Sunflower"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-267",
+    "question": "What is the national bird of Pakistan?",
+    "options": [
+      "Eagle",
+      "Chukar partridge",
+      "Parrot",
+      "Peacock"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-268",
+    "question": "What is the national tree of Pakistan?",
+    "options": [
+      "Neem",
+      "Deodar",
+      "Banyan",
+      "Peepal"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-269",
+    "question": "What is the largest ocean in the world?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-270",
+    "question": "Which is the smallest continent by land area?",
+    "options": [
+      "Europe",
+      "Australia",
+      "Antarctica",
+      "South America"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-271",
+    "question": "Which river is traditionally listed as the longest in the world?",
+    "options": [
+      "Amazon",
+      "Nile",
+      "Indus",
+      "Yangtze"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-272",
+    "question": "What is the largest desert in the world by area?",
+    "options": [
+      "Sahara",
+      "Antarctica",
+      "Gobi",
+      "Arabian Desert"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-273",
+    "question": "Which is the hardest naturally occurring substance?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Diamond",
+      "Silver"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-274",
+    "question": "What is the largest mammal in the world?",
+    "options": [
+      "Elephant",
+      "Blue whale",
+      "Giraffe",
+      "Hippopotamus"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-275",
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Earth",
+      "Mars"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-276",
+    "question": "What is the chemical symbol for gold?",
+    "options": [
+      "Au",
+      "Ag",
+      "Fe",
+      "Cu"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-277",
+    "question": "What is the chemical symbol for sodium?",
+    "options": [
+      "Na",
+      "S",
+      "So",
+      "N"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-278",
+    "question": "What is the chemical formula for water?",
+    "options": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-279",
+    "question": "Who is commonly credited with inventing the practical telephone?",
+    "options": [
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Nikola Tesla",
+      "Guglielmo Marconi"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-280",
+    "question": "Which is the largest country in the world by area?",
+    "options": [
+      "China",
+      "United States",
+      "Russia",
+      "Canada"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-281",
+    "question": "Which is the highest mountain above sea level?",
+    "options": [
+      "K2",
+      "Mount Everest",
+      "Nanga Parbat",
+      "Kangchenjunga"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-282",
+    "question": "What is the currency of Japan?",
+    "options": [
+      "Yuan",
+      "Yen",
+      "Won",
+      "Ringgit"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-283",
+    "question": "What is the capital of France?",
+    "options": [
+      "London",
+      "Paris",
+      "Berlin",
+      "Rome"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-284",
+    "question": "What is the national animal of Pakistan?",
+    "options": [
+      "Lion",
+      "Markhor",
+      "Tiger",
+      "Elephant"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-285",
+    "question": "What is the national language of Pakistan?",
+    "options": [
+      "English",
+      "Urdu",
+      "Punjabi",
+      "Sindhi"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-286",
+    "question": "Choose the synonym of “brave”.",
+    "options": [
+      "Cowardly",
+      "Courageous",
+      "Weak",
+      "Timid"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-287",
+    "question": "Choose the antonym of “ancient”.",
+    "options": [
+      "Old",
+      "Modern",
+      "Antique",
+      "Past"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-288",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "She is more taller than me.",
+      "She is taller than me.",
+      "She is tallest than me.",
+      "She is more tall than me."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-289",
+    "question": "Which idiom means “to start a task or make a start”?",
+    "options": [
+      "Get going",
+      "Get up",
+      "Get out",
+      "Get over"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-290",
+    "question": "Choose the synonym of “abundant”.",
+    "options": [
+      "Scarce",
+      "Plentiful",
+      "Rare",
+      "Limited"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-291",
+    "question": "What does the phrasal verb “give up” mean?",
+    "options": [
+      "To quit",
+      "To take",
+      "To donate",
+      "To follow"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-292",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "He don't like tea.",
+      "He doesn't like tea.",
+      "He not like tea.",
+      "He no like tea."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-293",
+    "question": "Which of the following is a common workplace for a teacher?",
+    "options": [
+      "School",
+      "Hospital",
+      "Airport",
+      "Restaurant"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-294",
+    "question": "What does “comprehension” mean?",
+    "options": [
+      "Understanding",
+      "Writing",
+      "Speaking",
+      "Memorizing"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "nccia-295",
+    "question": "Which spelling is correct?",
+    "options": [
+      "Recieve",
+      "Receive",
+      "Receeve",
+      "Receve"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-296",
+    "question": "What is the mean of 5, 10, 15, 20, and 25?",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-297",
+    "question": "What is the median of 2, 4, 6, 8, and 10?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-298",
+    "question": "If a car travels 80 km in 2 hours, what is its average speed?",
+    "options": [
+      "20 km/h",
+      "40 km/h",
+      "60 km/h",
+      "80 km/h"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "nccia-299",
+    "question": "What is the probability of rolling an odd number on a fair six-sided die?",
+    "options": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "nccia-300",
+    "question": "What is the mode of 1, 2, 2, 3, and 4?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answerIndex": 1
   }
 ];
