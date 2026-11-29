@@ -13,7 +13,7 @@ const dawn=[
 function open(url:string){Linking.openURL(url).catch(()=>Alert.alert('Unable to open link','Please try again later.'))}
 function Btn({label,onPress,soft=false}:{label:string;onPress:()=>void;soft?:boolean}){return <Pressable onPress={onPress} style={[s.btn,soft&&s.soft]}><Text style={[s.btnText,soft&&{color:G}]}>{label}</Text></Pressable>}
 function Card({children}:{children:React.ReactNode}){return <View style={s.card}>{children}</View>}
-function Header({title,sub}:{title:string;sub:string}){return <View style={s.header}><Text style={s.brand}>THE TUITION CENTRE</Text><Text style={s.h1}>{title}</Text><Text style={s.sub}>{sub}</Text></View>}
+function Header({title,sub}:{title:string;sub:string}){return <View style={s.header}><Text style={s.brand}>the tUtion Centre</Text><Text style={s.h1}>{title}</Text><Text style={s.sub}>{sub}</Text></View>}
 export default function App(){
  const [tab,setTab]=useState<Tab>('Home'),[region,setRegion]=useState<string>('All Pakistan'),[query,setQuery]=useState(''),[progress,setProgress]=useState<Progress>({bookmarks:[],completedQuizIds:[]}),[selectedPost,setSelectedPost]=useState<{family:string;post:string;bps:string}|null>(null),[selectedMcqSubject,setSelectedMcqSubject]=useState<string|null>(null),[englishCategory,setEnglishCategory]=useState<string|null>(null),[answers,setAnswers]=useState<Record<string,number>>({}),[quizFinished,setQuizFinished]=useState(false),[expanded,setExpanded]=useState(0),[mcqPage,setMcqPage]=useState(0),[gotoPage,setGotoPage]=useState('1');
  const tabHistory=useRef<Tab[]>([]);
