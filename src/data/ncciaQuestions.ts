@@ -3661,7 +3661,7 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "moral",
       "morale",
       "morral",
-      "morral"
+      "morale"
     ],
     "answerIndex": 0
   },
@@ -3672,7 +3672,7 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "moral",
       "morale",
       "morral",
-      "morral"
+      "morals"
     ],
     "answerIndex": 1
   },
@@ -4739,7 +4739,7 @@ export const ncciaQuestions: NcciaQuestion[] = [
       "moral",
       "morale",
       "morral",
-      "morale"
+      "morals"
     ],
     "answerIndex": 0
   },
