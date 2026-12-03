@@ -1,6 +1,6 @@
 # Pak-Prep
 
-Pakistan-wide government-job preparation for **BPS-5 to BPS-22** across Federal, Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan, AJK and Gilgit-Baltistan.
+Pakistan-wide government-job preparation for **BPS-5 to BPS-18** across Federal, Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan, AJK and Gilgit-Baltistan.
 
 ## Current repository contents
 - Expo / React Native mobile app for Android and iOS.
