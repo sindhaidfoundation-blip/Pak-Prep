@@ -1,4 +1,6 @@
-# Pak-Prep
+# The Tuition Centre
+
+> Formerly Pak-Prep. App display name: **The Tuition Centre**.
 
 Pakistan-wide government-job preparation for **BPS-5 to BPS-18** across Federal, Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan, AJK and Gilgit-Baltistan.
 
@@ -7,7 +9,7 @@ Pakistan-wide government-job preparation for **BPS-5 to BPS-18** across Federal,
 - Home, nationwide job directory, subject catalogue, practice quiz, Dawn vocabulary and saved-material screens.
 - Individual post listings under job families and official recruiting-body links.
 - Original sample practice questions clearly labelled as practice, not official past papers.
-- 62 General Knowledge practice MCQs are currently present; the requested 3,000-question sourced bank is not yet complete or independently imported/verified.
+- 1,730 original practice MCQs are currently present across the existing subject bank. This is not yet the requested 3,000-question sourced bank, and factual answers still require independent verification.
 - Device-local bookmarks and quiz completion using AsyncStorage.
 - Optional Supabase client scaffold and relational SQL migration with row-level security.
 - CSV template and validation script for authorized past-paper imports.
@@ -23,7 +25,7 @@ Pakistan-wide government-job preparation for **BPS-5 to BPS-18** across Federal,
 ## Scripts
 - `npm start` — start Expo.
 - `npm run typecheck` — TypeScript check.
-- `npm run validate` — validate the past-paper CSV structure.
+- `npm run validate` — run both past-paper CSV and MCQ validation.
 
 ## Supabase setup (optional backend)
 1. Create a Supabase project.
@@ -64,4 +66,5 @@ Google Play Console, Apple Developer Program/App Store Connect and any additiona
 ## Validation
 - `npm run typecheck` — TypeScript compile-time checks.
 - `npm run validate` — checks the past-paper import CSV structure.
-- `npm run validate:mcqs` — checks MCQ IDs, option counts, answer indexes and required fields.
+- `npm run validate:papers` — validate the past-paper CSV structure.
+- `npm run validate:mcqs` — checks MCQ IDs, recognized subjects, option counts, answer indexes, explanations and duplicate question stems (while ignoring generic reusable prompts).
