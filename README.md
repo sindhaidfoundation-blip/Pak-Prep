@@ -5,9 +5,11 @@ Pakistan-wide government-job preparation for **BPS-5 to BPS-18** across Federal,
 ## Current repository contents
 - Expo / React Native mobile app for Android and iOS.
 - Home, nationwide job directory, subject catalogue, practice quiz, Dawn vocabulary and saved-material screens.
-- Individual post listings under job families and official recruiting-body links.
+- Individual post listings under job families and official recruiting-body links for FPSC, PPSC, SPSC, KPPSC, BPSC, STS and NTS.
+- Dedicated CSS, PMS and Sindh CCE preparation pathways with links to the responsible official bodies.
+- English / Urdu interface language selector; language preference is saved on the device.
 - Original sample practice questions clearly labelled as practice, not official past papers.
-- 62 General Knowledge practice MCQs are currently present; the requested 3,000-question sourced bank is not yet complete or independently imported/verified.
+- 1,730 original practice MCQs are currently present across 19 subject labels, including 107 General Knowledge MCQs; the 3,000-question General Knowledge target is not yet complete.
 - Device-local bookmarks and quiz completion using AsyncStorage.
 - Optional Supabase client scaffold and relational SQL migration with row-level security.
 - CSV template and validation script for authorized past-paper imports.
@@ -65,3 +67,4 @@ Google Play Console, Apple Developer Program/App Store Connect and any additiona
 - `npm run typecheck` — TypeScript compile-time checks.
 - `npm run validate` — checks the past-paper import CSV structure.
 - `npm run validate:mcqs` — checks MCQ IDs, option counts, answer indexes and required fields.
+- `npm run validate:catalog` — checks selected recruiting bodies and CSS/PMS/CCE preparation pathways.

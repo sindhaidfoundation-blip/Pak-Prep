@@ -24,3 +24,5 @@ jobs:
         run: npm run validate
       - name: MCQ data validation
         run: npm run validate:mcqs
+      - name: Recruitment and exam-track catalog validation
+        run: npm run validate:catalog

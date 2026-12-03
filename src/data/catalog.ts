@@ -40,3 +40,9 @@ export const jobFamilies = [
 export const subjects = [
  'NCCIA','English','General Knowledge','Pakistan Studies / Pak Affairs','Islamic Studies','Everyday Science','Mathematics','Computer Science','Current Affairs','Urdu','Sindhi','Pedagogy','Analytical Reasoning','Geography'
 ] as const;
+
+export const examTracks = [
+ {id:'css',name:'CSS Competitive Examination',level:'Federal · FPSC · BPS-17',focus:'MPT screening, written examination, essay, précis, compulsory and optional subjects, psychological assessment and viva voce. Always follow the latest FPSC advertisement and syllabus.',url:'https://www.fpsc.gov.pk/'},
+ {id:'pms',name:'Provincial Management Service (PMS)',level:'Provincial commissions · BPS-17',focus:'Provincial competitive examination preparation, including essay writing, general knowledge, Pakistan affairs, current affairs and the optional subjects listed by the relevant commission.',url:'https://www.ppsc.gop.pk/'},
+ {id:'sindh-cce',name:'Sindh Combined Competitive Examination (CCE)',level:'Sindh · SPSC · BPS-17',focus:'Sindh-focused competitive examination preparation. Confirm the current CCE structure, eligibility and syllabus directly with SPSC.',url:'https://www.spsc.gov.pk/'}
+] as const;
