@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "The Tuition Centre",
-    "slug": "the-tuition-centre",
+    "name": "Pak-Prep Mobile App",
+    "slug": "pak-prep-mobile-app",
     "version": "1.0.1",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
@@ -15,7 +15,9 @@
       "versionCode": 2
     },
     "extra": {
-      "eas": {}
+      "eas": {
+        "projectId": "516f8028-053f-46ad-9898-ee763387f4ed"
+      }
     }
   }
 }
